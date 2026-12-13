@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- ATLaS: Buffers 0.1.0 (preview)
+@@LICENSE@@
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ATLaS: Buffers</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<header><div class="wrap bar">
+<div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4h10M13 4v10L6 25c-1 2 0 3 2 3h16c2 0 3-1 2-3l-7-11V4M10 21h12M14 17h4"/></svg></span><div><small><a href="https://ugurlab.github.io/desk-and-bench/">Desk &amp; Bench</a></small><h1>ATLaS: Buffers</h1></div></div>
+<div class="bar-actions"><span class="pill">0.1.0 (preview)</span><button class="quiet" id="historyButton">History (0)</button></div>
+</div></header>
+<main class="wrap">
+<section class="intro"><p class="preview-note">Research preview. The author assumes no responsibility for laboratory use. Check the final pH with a calibrated pH meter.</p></section>
+<div class="app-layout">
+<aside><nav class="nav" aria-label="Buffer tools">
+<button type="button" data-tab="recipes" aria-current="page">Recipes</button>
+<button type="button" data-tab="tables">pH tables</button>
+<button type="button" data-tab="reference">Buffer reference</button>
+</nav><p class="nav-note">Works offline. History clears when you close or reload the app.</p></aside>
+<section class="workspace" id="workspace" aria-labelledby="toolTitle">
+<div class="workspace-head"><div><h2 id="toolTitle"></h2><p id="toolDescription"></p></div><button class="quiet" id="exampleButton">Load example</button></div>
+<div class="cards" id="calculator">
+<section class="card"><div class="card-body">
+<h3>Preparation inputs</h3>
+<form id="calculatorForm" novalidate>
+<div class="form-grid" id="fields"></div>
+<div id="error" class="error" role="alert" hidden></div>
+<div class="form-actions"><button class="button primary" type="submit">Calculate</button><button class="button" id="resetButton" type="button">Reset</button></div>
+</form></div></section>
+<section class="output"><div class="card" id="resultCard"><div class="result-head">Result<span id="resultStatus">Ready</span></div>
+<div id="result" class="result-content" aria-live="polite"><p class="result-empty">Enter your values and calculate.</p></div></div>
+<details class="formula" open><summary>Formula &amp; assumptions</summary><div id="formula" class="formula-text"></div></details>
+</section></div>
+<section id="referencePanel" hidden>
+<div class="card card-body reference-controls"><div class="form-grid">
+<label class="field">Search buffers<input type="search" id="referenceSearch" placeholder="e.g. HEPES"></label>
+<label class="field">Useful range contains pH<input id="referencePH" inputmode="decimal" placeholder="Any pH"></label>
+</div><p class="form-foot">Working (apparent) pKa depends on solution conditions. A pH filter only includes records with a sourced useful range.</p></div>
+<div id="referenceCards" class="reference-grid" aria-live="polite"></div>
+</section>
+</section></div>
+<footer>Made by <a href="https://github.com/ugurlab">ugurlab</a> · <a href="https://ugurlab.github.io/desk-and-bench/">Desk &amp; Bench</a></footer>
+</main>
+<dialog id="historyDialog" aria-labelledby="historyTitle"><form method="dialog"><button class="quiet dialog-close">Close</button></form><h2 id="historyTitle">Session history</h2>
+<p>These records clear when you close or reload the app.</p><div class="actions"><button class="quiet" id="copyAll">Copy all</button><button class="quiet" id="clearHistory">Clear history</button></div><div id="historyList"></div></dialog>
+<div id="announcement" class="sr-only" role="status"></div>
+<script type="application/json" id="dataset">@@DATA@@</script>
+<script>@@CORE@@</script>
+<script>@@UI@@</script>
+</body></html>

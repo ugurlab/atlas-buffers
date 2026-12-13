@@ -1,0 +1,9 @@
+{
+  "sspe": {
+    "component": "EDTA",
+    "form_used": "disodium dihydrate",
+    "reference_form": "disodium dihydrate",
+    "source": "Sambrook and Russell, Molecular Cloning (3rd ed.), 20× SSPE; Current Protocols, Unit 3.3, 7.4 g/L disodium EDTA. At 372.24 g/mol this is about 0.020 M. Takara confirms the dihydrate explicitly.",
+    "url": "https://www.takarabiomed.com.cn/DownLoad/2025%E5%B9%B4%E5%95%86%E5%93%81%E7%9B%AE%E5%BD%95.pdf#page=69"
+  }
+}

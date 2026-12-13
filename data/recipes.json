@@ -1,0 +1,3876 @@
+[
+  {
+    "id": "te",
+    "name": "TE buffer",
+    "aliases": "Tris-EDTA",
+    "field": "molecular biology",
+    "purpose": "Nucleic acid storage",
+    "concentration_basis": "1×",
+    "target_ph": 8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 10,
+        "unit": "mM",
+        "form_used": "Tris-Cl stock",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 1,
+        "unit": "mM",
+        "form_used": "pH 8 stock",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset stocks",
+    "preparation_summary": "Add the selected Tris-Cl stock to water, then add pH 8.0 EDTA stock. Bring to final volume. The Tris stock fixes the nominal pH.",
+    "storage_and_stability": null,
+    "known_variants": "pH 7.4 and 7.5 also listed",
+    "source_ids": "S10",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tae",
+    "name": "TAE",
+    "aliases": "Tris-acetate-EDTA",
+    "field": "molecular biology",
+    "purpose": "Agarose electrophoresis",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 40,
+        "unit": "mM",
+        "form_used": "base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Acetic acid",
+        "final_concentration": 20,
+        "unit": "mM",
+        "form_used": "glacial",
+        "available_forms": [
+          {
+            "reagent": "Acetic acid",
+            "form": "glacial",
+            "formula": "C2H4O2",
+            "molar_mass_g_per_mol": 60.05,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 1,
+        "unit": "mM",
+        "form_used": "pH 8 stock",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dilute 1 part 50× TAE with 49 parts water. Mix to final volume without titration.",
+    "storage_and_stability": null,
+    "known_variants": "Often supplied as 50×",
+    "source_ids": "S12",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "tbe",
+    "name": "TBE",
+    "aliases": "Tris-borate-EDTA",
+    "field": "molecular biology",
+    "purpose": "Nucleic acid electrophoresis",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 89,
+        "unit": "mM",
+        "form_used": "base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Boric acid",
+        "final_concentration": 89,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Boric acid",
+            "form": "free acid",
+            "formula": "H3BO3",
+            "molar_mass_g_per_mol": 61.83,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 2,
+        "unit": "mM",
+        "form_used": "pH 8 stock",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dilute 1 part 10× TBE with 9 parts water. Mix to final volume without titration.",
+    "storage_and_stability": null,
+    "known_variants": "10× and 5× stocks exist",
+    "source_ids": "S12",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "ssc",
+    "name": "SSC",
+    "aliases": "Saline sodium citrate",
+    "field": "molecular biology",
+    "purpose": "Hybridization and washes",
+    "concentration_basis": "20×",
+    "target_ph": 7,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 3,
+        "unit": "M",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Trisodium citrate",
+        "final_concentration": 0.3,
+        "unit": "M",
+        "form_used": "dihydrate",
+        "available_forms": [
+          {
+            "reagent": "Trisodium citrate",
+            "form": "anhydrous",
+            "formula": "C6H5Na3O7",
+            "molar_mass_g_per_mol": 258.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Trisodium citrate",
+            "form": "dihydrate",
+            "formula": "C6H5Na3O7·2H2O",
+            "molar_mass_g_per_mol": 294.1,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Dissolve NaCl and trisodium citrate dihydrate in about 90% of the final water volume, set pH 7.0 with HCl, bring to volume and filter sterilize.",
+    "storage_and_stability": null,
+    "known_variants": "Stock pH; dilute for intended stringency",
+    "source_ids": "S10",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "sspe",
+    "name": "SSPE",
+    "aliases": "Saline sodium phosphate EDTA",
+    "field": "molecular biology",
+    "purpose": "Hybridization and washes",
+    "concentration_basis": "20×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 175.2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaH2PO4",
+        "final_concentration": 27.6,
+        "unit": "g/L",
+        "form_used": "monohydrate",
+        "available_forms": [
+          {
+            "reagent": "NaH2PO4",
+            "form": "anhydrous",
+            "formula": "NaH2PO4",
+            "molar_mass_g_per_mol": 119.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "monohydrate",
+            "formula": "NaH2PO4·H2O",
+            "molar_mass_g_per_mol": 137.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "dihydrate",
+            "formula": "NaH2PO4·2H2O",
+            "molar_mass_g_per_mol": 156.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 7.4,
+        "unit": "g/L",
+        "form_used": "disodium hydration unspecified",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "NaOH",
+    "preparation_summary": "Dissolve NaCl, monobasic phosphate and disodium EDTA in about 80% of the final water volume. Set pH 7.4 with NaOH, bring to volume and filter sterilize.",
+    "storage_and_stability": null,
+    "known_variants": "3.2 M refers to total sodium in the source",
+    "source_ids": "S10",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tbs",
+    "name": "TBS",
+    "aliases": "Tris-buffered saline",
+    "field": "molecular biology",
+    "purpose": "Wash buffer",
+    "concentration_basis": "1×",
+    "target_ph": 7.5,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "Tris-Cl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 0.9,
+        "unit": "percent w/v",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris-Cl stock",
+    "preparation_summary": "Combine the pH 7.5 Tris-Cl stock with NaCl in water and bring to volume.",
+    "storage_and_stability": "Several months at 4 °C in S10",
+    "known_variants": "Tris concentration varies among sources",
+    "source_ids": "S10",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tbst",
+    "name": "TBS-T",
+    "aliases": "TTBS",
+    "field": "protein work",
+    "purpose": "Immunoblot wash",
+    "concentration_basis": "1×",
+    "target_ph": 7.5,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "Tris-Cl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 0.9,
+        "unit": "percent w/v",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Tween 20",
+        "final_concentration": 0.1,
+        "unit": "percent w/v",
+        "form_used": "polysorbate 20",
+        "available_forms": [
+          {
+            "reagent": "Tween 20",
+            "form": "polysorbate mixture; approximate average only",
+            "formula": null,
+            "molar_mass_g_per_mol": 1228,
+            "source_id": "R7",
+            "conversion_rule": "No exact molar mass conversion for this mixture."
+          }
+        ],
+        "form_notes": "Use the documented percent basis and product identity."
+      }
+    ],
+    "how_ph_is_set": "Preset TBS stock",
+    "preparation_summary": "Prepare the pH 7.5 TBS variant, dissolve the stated Tween 20 amount in TBS and bring to final volume with TBS.",
+    "storage_and_stability": "Several months at 4 °C in S10",
+    "known_variants": "Tween loading and percent basis vary",
+    "source_ids": "S10",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "pbs-154",
+    "name": "PBS (154 mM NaCl)",
+    "aliases": "PBS",
+    "field": "molecular biology",
+    "purpose": "Isotonic wash",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 9,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 1.15,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaH2PO4",
+        "final_concentration": 0.23,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "NaH2PO4",
+            "form": "anhydrous",
+            "formula": "NaH2PO4",
+            "molar_mass_g_per_mol": 119.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "monohydrate",
+            "formula": "NaH2PO4·H2O",
+            "molar_mass_g_per_mol": 137.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "dihydrate",
+            "formula": "NaH2PO4·2H2O",
+            "molar_mass_g_per_mol": 156.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl or NaOH",
+    "preparation_summary": "Dissolve monobasic and dibasic phosphate and NaCl in about 90% of the water. Set pH 7.2–7.4 with NaOH or HCl and bring to volume.",
+    "storage_and_stability": null,
+    "known_variants": "Target pH range 7.2-7.4 in S10; distinct from KCl-containing PBS",
+    "source_ids": "S10",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "pbs-137",
+    "name": "PBS (137 mM NaCl)",
+    "aliases": "PBS",
+    "field": "molecular biology",
+    "purpose": "Isotonic wash",
+    "concentration_basis": "1×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 8,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 1.15,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Acid/base as specified by source",
+    "preparation_summary": "Dissolve NaCl, KCl and both phosphates in about 80% of the water, set pH 7.4, bring to volume and autoclave per Bio-Rad.",
+    "storage_and_stability": null,
+    "known_variants": "Bio-Rad phosphate composition; other PBS formulations use higher dibasic phosphate.",
+    "source_ids": "S13",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "pbst",
+    "name": "PBS-T (Sigma P3563)",
+    "aliases": "PBST",
+    "field": "protein work",
+    "purpose": "Immunoblot wash",
+    "concentration_basis": "1×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Total phosphate",
+        "final_concentration": 0.01,
+        "unit": "M",
+        "form_used": "phosphate blend",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "anhydrous",
+            "formula": "NaH2PO4",
+            "molar_mass_g_per_mol": 119.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "monohydrate",
+            "formula": "NaH2PO4·H2O",
+            "molar_mass_g_per_mol": 137.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "dihydrate",
+            "formula": "NaH2PO4·2H2O",
+            "molar_mass_g_per_mol": 156.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "anhydrous",
+            "formula": "K2HPO4",
+            "molar_mass_g_per_mol": 174.18,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "trihydrate",
+            "formula": "K2HPO4·3H2O",
+            "molar_mass_g_per_mol": 228.22,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 0.138,
+        "unit": "M",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 0.0027,
+        "unit": "M",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Tween 20",
+        "final_concentration": 0.05,
+        "unit": "percent",
+        "form_used": "polysorbate 20",
+        "available_forms": [
+          {
+            "reagent": "Tween 20",
+            "form": "polysorbate mixture; approximate average only",
+            "formula": null,
+            "molar_mass_g_per_mol": 1228,
+            "source_id": "R7",
+            "conversion_rule": "No exact molar mass conversion for this mixture."
+          }
+        ],
+        "form_notes": "Use the documented percent basis and product identity."
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Dissolve one Sigma P3563 pouch in water to 1 L. Scale using the product's stated 1× basis.",
+    "storage_and_stability": null,
+    "known_variants": "Manufacturer powder formulation. Individual phosphate forms and Tween percent basis are unspecified.",
+    "source_ids": "S32",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "dpbs-14190",
+    "name": "DPBS without Ca/Mg",
+    "aliases": "Dulbecco PBS",
+    "field": "cell culture",
+    "purpose": "Balanced salt wash",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 8,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 2.16,
+        "unit": "g/L",
+        "form_used": "heptahydrate",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Use the supplied sterile 1× solution. The published salt list does not specify a compounding order, titrant or sterilization cycle.",
+    "storage_and_stability": null,
+    "known_variants": "Gibco 14190; no added Ca/Mg",
+    "source_ids": "S14",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "dpbs-14040",
+    "name": "DPBS with Ca/Mg",
+    "aliases": "Dulbecco PBS",
+    "field": "cell culture",
+    "purpose": "Balanced salt wash",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 8,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 2.16,
+        "unit": "g/L",
+        "form_used": "heptahydrate",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "CaCl2",
+        "final_concentration": 0.1,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "CaCl2",
+            "form": "anhydrous",
+            "formula": "CaCl2",
+            "molar_mass_g_per_mol": 110.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "CaCl2",
+            "form": "dihydrate",
+            "formula": "CaCl2·2H2O",
+            "molar_mass_g_per_mol": 147.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "MgCl2",
+        "final_concentration": 0.1,
+        "unit": "g/L",
+        "form_used": "hexahydrate",
+        "available_forms": [
+          {
+            "reagent": "MgCl2",
+            "form": "anhydrous",
+            "formula": "MgCl2",
+            "molar_mass_g_per_mol": 95.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "MgCl2",
+            "form": "hexahydrate",
+            "formula": "MgCl2·6H2O",
+            "molar_mass_g_per_mol": 203.3,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Use the supplied sterile 1× calcium/magnesium formulation. The supplier does not specify a compounding order, titrant or sterilization cycle.",
+    "storage_and_stability": null,
+    "known_variants": "Gibco 14040; added Ca/Mg",
+    "source_ids": "S15",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "tris-stock",
+    "name": "Tris-HCl stock",
+    "aliases": "Tris-Cl",
+    "field": "molecular biology",
+    "purpose": "General stock",
+    "concentration_basis": "1 M stock",
+    "target_ph": 8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 1,
+        "unit": "M",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Dissolve Tris base in about 80% of the final water volume. Bring to the selected working temperature, titrate with HCl, bring to volume and filter sterilize if needed.",
+    "storage_and_stability": "Up to six months at 4 °C or room temperature in S10",
+    "known_variants": "Also common at pH 7.4 and 7.5",
+    "source_ids": "S10",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "edta-stock",
+    "name": "EDTA stock",
+    "aliases": "Disodium EDTA",
+    "field": "molecular biology",
+    "purpose": "Chelator stock",
+    "concentration_basis": "0.5 M stock",
+    "target_ph": 8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "EDTA",
+        "final_concentration": 0.5,
+        "unit": "M",
+        "form_used": "disodium dihydrate",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "NaOH",
+    "preparation_summary": "Disperse disodium EDTA dihydrate in water. Add NaOH gradually during dissolution to reach pH 8.0, bring to volume and filter sterilize.",
+    "storage_and_stability": null,
+    "known_variants": "pH adjustment aids dissolution",
+    "source_ids": "S10",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "naoac-52",
+    "name": "Sodium acetate pH 5.2",
+    "aliases": "NaOAc",
+    "field": "molecular biology",
+    "purpose": "Nucleic acid precipitation stock",
+    "concentration_basis": "3 M stock",
+    "target_ph": 5.2,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Sodium acetate",
+        "final_concentration": 3,
+        "unit": "M",
+        "form_used": "trihydrate",
+        "available_forms": [
+          {
+            "reagent": "Sodium acetate",
+            "form": "anhydrous",
+            "formula": "C2H3NaO2",
+            "molar_mass_g_per_mol": 82.03,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Sodium acetate",
+            "form": "trihydrate",
+            "formula": "C2H3NaO2·3H2O",
+            "molar_mass_g_per_mol": 136.08,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Acetic acid",
+    "preparation_summary": "Dissolve sodium acetate trihydrate in about 80% of the water, adjust to pH 5.2 with 3 M acetic acid, bring to volume and filter sterilize.",
+    "storage_and_stability": null,
+    "known_variants": "Stock distinct from 0.2 M assay acetate",
+    "source_ids": "S10",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "urea-load",
+    "name": "Urea loading buffer",
+    "aliases": "Denaturing loading buffer",
+    "field": "molecular biology",
+    "purpose": "Denaturing electrophoresis samples",
+    "concentration_basis": "2×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Urea",
+        "final_concentration": 8,
+        "unit": "M",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Urea",
+            "form": "solid",
+            "formula": "CH4N2O",
+            "molar_mass_g_per_mol": 60.06,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "disodium hydrate basis",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Bromophenol blue",
+        "final_concentration": 0.05,
+        "unit": "percent w/v",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Bromophenol blue",
+            "form": "free acid",
+            "formula": "C19H10Br4O5S",
+            "molar_mass_g_per_mol": 669.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Bromophenol blue",
+            "form": "sodium salt",
+            "formula": "C19H9Br4NaO5S",
+            "molar_mass_g_per_mol": 691.94,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Xylene cyanol FF",
+        "final_concentration": 0.05,
+        "unit": "percent w/v",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Xylene cyanol FF",
+            "form": "sodium salt",
+            "formula": "C25H27N2NaO6S2",
+            "molar_mass_g_per_mol": 538.61,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Fixed composition",
+    "preparation_summary": "Dissolve the EDTA and tracking dyes in water, add urea and mix until dissolved. Bring to final volume. The protocol specifies no sterilization.",
+    "storage_and_stability": null,
+    "known_variants": "Source specifies no sterilization",
+    "source_ids": "S10",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "laemmli-stacking",
+    "name": "Laemmli stacking buffer",
+    "aliases": "Stacking-gel Tris",
+    "field": "protein work",
+    "purpose": "Stacking gel aqueous buffer",
+    "concentration_basis": "1×",
+    "target_ph": 6.8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 125,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 0.1,
+        "unit": "percent w/v",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris stock",
+    "preparation_summary": "Prepare Tris stock at pH 6.8 with HCl, then use it with SDS in the stacking-gel formulation. Count both stock volumes toward the final gel volume.",
+    "storage_and_stability": null,
+    "known_variants": "Acrylamide and polymerization reagents are separately chosen",
+    "source_ids": "S19",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "laemmli-resolving",
+    "name": "Laemmli resolving buffer",
+    "aliases": "Separating-gel Tris",
+    "field": "protein work",
+    "purpose": "Resolving gel aqueous buffer",
+    "concentration_basis": "1×",
+    "target_ph": 8.8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 375,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 0.1,
+        "unit": "percent w/v",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris stock",
+    "preparation_summary": "Prepare Tris stock at pH 8.8 with HCl, then use it with SDS in the resolving-gel formulation. Count both stock volumes toward the final gel volume.",
+    "storage_and_stability": null,
+    "known_variants": "Gel percentage is separate",
+    "source_ids": "S19",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "laemmli-running",
+    "name": "Tris-glycine-SDS running buffer",
+    "aliases": "Laemmli running buffer",
+    "field": "protein work",
+    "purpose": "SDS-PAGE running buffer",
+    "concentration_basis": "1×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 25,
+        "unit": "mM",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycine",
+        "final_concentration": 190,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Glycine",
+            "form": "free amino acid",
+            "formula": "C2H5NO2",
+            "molar_mass_g_per_mol": 75.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 0.1,
+        "unit": "percent w/v",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dissolve Tris base and glycine in most of the water, add SDS and bring to volume. Leave the resulting pH unadjusted.",
+    "storage_and_stability": null,
+    "known_variants": "Distinguish from methanol-containing wet transfer buffer Bio-Rad immunoblot guide lists 190 mM glycine; the separate Bio-Rad electrophoresis 10× variant gives 192 mM at 1×.",
+    "source_ids": "S13",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "laemmli-sample-2x",
+    "name": "Laemmli sample buffer",
+    "aliases": "Reducing sample buffer",
+    "field": "protein work",
+    "purpose": "Electrophoresis sample preparation",
+    "concentration_basis": "2×",
+    "target_ph": 6.8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 125,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 4,
+        "unit": "percent",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycerol",
+        "final_concentration": 20,
+        "unit": "percent",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "Glycerol",
+            "form": "neat",
+            "formula": "C3H8O3",
+            "molar_mass_g_per_mol": 92.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Bromophenol blue",
+        "final_concentration": 0.02,
+        "unit": "percent",
+        "form_used": "dye",
+        "available_forms": [
+          {
+            "reagent": "Bromophenol blue",
+            "form": "free acid",
+            "formula": "C19H10Br4O5S",
+            "molar_mass_g_per_mol": 669.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Bromophenol blue",
+            "form": "sodium salt",
+            "formula": "C19H9Br4NaO5S",
+            "molar_mass_g_per_mol": 691.94,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "2-mercaptoethanol",
+        "final_concentration": 10,
+        "unit": "percent",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "2-mercaptoethanol",
+            "form": "neat",
+            "formula": "C2H6OS",
+            "molar_mass_g_per_mol": 78.13,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris stock",
+    "preparation_summary": "Prepare Tris-HCl at pH 6.8, mix in SDS, glycerol and dye, and bring to volume accounting for the reducer. Add fresh reducer immediately before use.",
+    "storage_and_stability": null,
+    "known_variants": "Bio-Rad gives 10% 2-mercaptoethanol or 200 mM DTT. Percent bases are not all defined in the source.",
+    "source_ids": "S13",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "laemmli-sample-4x",
+    "name": "Bio-Rad Laemmli sample buffer",
+    "aliases": "4× LDS sample buffer",
+    "field": "protein work",
+    "purpose": "Electrophoresis sample preparation",
+    "concentration_basis": "4×",
+    "target_ph": 6.8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 277.8,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "LDS",
+        "final_concentration": 4.4,
+        "unit": "percent",
+        "form_used": "lithium dodecyl sulfate",
+        "available_forms": [
+          {
+            "reagent": "LDS",
+            "form": "lithium salt",
+            "formula": "C12H25LiO4S",
+            "molar_mass_g_per_mol": 272.34,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycerol",
+        "final_concentration": 44.4,
+        "unit": "percent v/v",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "Glycerol",
+            "form": "neat",
+            "formula": "C3H8O3",
+            "molar_mass_g_per_mol": 92.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Bromophenol blue",
+        "final_concentration": 0.02,
+        "unit": "percent",
+        "form_used": "dye",
+        "available_forms": [
+          {
+            "reagent": "Bromophenol blue",
+            "form": "free acid",
+            "formula": "C19H10Br4O5S",
+            "molar_mass_g_per_mol": 669.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Bromophenol blue",
+            "form": "sodium salt",
+            "formula": "C19H9Br4NaO5S",
+            "molar_mass_g_per_mol": 691.94,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Use the supplied 4× Bio-Rad LDS concentrate at its labeled strength and account for reducer and sample volume in the final dilution.",
+    "storage_and_stability": null,
+    "known_variants": "LDS product; not a doubled 2× SDS formulation",
+    "source_ids": "S20",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "towbin",
+    "name": "Towbin transfer buffer",
+    "aliases": "Tris-glycine-methanol",
+    "field": "protein work",
+    "purpose": "Wet electrotransfer",
+    "concentration_basis": "1×",
+    "target_ph": 8.3,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 25,
+        "unit": "mM",
+        "form_used": "Tris base (mass-verified recipe variant)",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycine",
+        "final_concentration": 192,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Glycine",
+            "form": "free amino acid",
+            "formula": "C2H5NO2",
+            "molar_mass_g_per_mol": 75.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Methanol",
+        "final_concentration": 20,
+        "unit": "percent v/v",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "Methanol",
+            "form": "neat",
+            "formula": "CH4O",
+            "molar_mass_g_per_mol": 32.04,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Fixed composition",
+    "preparation_summary": "Dissolve Tris and glycine in water, then add methanol and bring to volume. Use the source's wet-transfer composition.",
+    "storage_and_stability": null,
+    "known_variants": "Methanol fraction can vary by membrane and target",
+    "source_ids": "S21;R4",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "ripa-thermo",
+    "name": "RIPA (Thermo formulation)",
+    "aliases": "RIPA",
+    "field": "protein work",
+    "purpose": "Mammalian protein extraction",
+    "concentration_basis": "1×",
+    "target_ph": 7.6,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 25,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 150,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NP-40",
+        "final_concentration": 1,
+        "unit": "percent",
+        "form_used": "detergent",
+        "available_forms": [
+          {
+            "reagent": "NP-40",
+            "form": "commercial surfactant mixture; verify brand and basis",
+            "formula": null,
+            "molar_mass_g_per_mol": null,
+            "source_id": "R7",
+            "conversion_rule": "No exact molar mass conversion for this mixture."
+          }
+        ],
+        "form_notes": "Use the documented percent basis and product identity."
+      },
+      {
+        "name": "Sodium deoxycholate",
+        "final_concentration": 1,
+        "unit": "percent",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "Sodium deoxycholate",
+            "form": "anhydrous sodium salt",
+            "formula": "C24H39NaO4",
+            "molar_mass_g_per_mol": 414.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Sodium deoxycholate",
+            "form": "monohydrate",
+            "formula": "C24H39NaO4·H2O",
+            "molar_mass_g_per_mol": 432.57,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 0.1,
+        "unit": "percent",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Use the supplied 1× buffer, chill it and add any separately chosen inhibitors immediately before use.",
+    "storage_and_stability": "4 °C per S16",
+    "known_variants": "No inhibitor cocktail in supplied buffer",
+    "source_ids": "S16",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "ripa-biorad",
+    "name": "RIPA (Bio-Rad formulation)",
+    "aliases": "RIPA",
+    "field": "protein work",
+    "purpose": "Protein extraction",
+    "concentration_basis": "1×",
+    "target_ph": 8,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "Tris-HCl",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 150,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NP-40",
+        "final_concentration": 1,
+        "unit": "percent",
+        "form_used": "detergent",
+        "available_forms": [
+          {
+            "reagent": "NP-40",
+            "form": "commercial surfactant mixture; verify brand and basis",
+            "formula": null,
+            "molar_mass_g_per_mol": null,
+            "source_id": "R7",
+            "conversion_rule": "No exact molar mass conversion for this mixture."
+          }
+        ],
+        "form_notes": "Use the documented percent basis and product identity."
+      },
+      {
+        "name": "Sodium deoxycholate",
+        "final_concentration": 0.5,
+        "unit": "percent",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "Sodium deoxycholate",
+            "form": "anhydrous sodium salt",
+            "formula": "C24H39NaO4",
+            "molar_mass_g_per_mol": 414.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Sodium deoxycholate",
+            "form": "monohydrate",
+            "formula": "C24H39NaO4·H2O",
+            "molar_mass_g_per_mol": 432.57,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 0.1,
+        "unit": "percent",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris stock",
+    "preparation_summary": "Prepare the pH 8.0 Tris base solution, dissolve NaCl, then mix in NP-40, sodium deoxycholate and SDS. Bring to volume and add fresh inhibitors if used.",
+    "storage_and_stability": null,
+    "known_variants": "Different Tris and deoxycholate from Thermo formula",
+    "source_ids": "S13",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tris-maleate",
+    "name": "Tris-maleate",
+    "aliases": "Tris acid maleate",
+    "field": "biochemistry",
+    "purpose": "Assay buffer",
+    "concentration_basis": "0.05 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Maleic acid",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "free acid",
+        "available_forms": [
+          {
+            "reagent": "Maleic acid",
+            "form": "free acid",
+            "formula": "C4H4O4",
+            "molar_mass_g_per_mol": 116.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "NaOH",
+    "preparation_summary": "Prepare the equimolar Tris base and maleic acid stock in water. Combine the aliquot with the tabulated 0.2 M NaOH amount and dilute to the specified final volume.",
+    "storage_and_stability": null,
+    "known_variants": "Use source table for target; verify experimentally",
+    "source_ids": "S22",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "sodium-phosphate",
+    "name": "Sodium phosphate",
+    "aliases": "Gomori-style phosphate",
+    "field": "biochemistry",
+    "purpose": "Assay buffer",
+    "concentration_basis": "0.1 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": 25,
+    "components": [
+      {
+        "name": "Total phosphate",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "NaH2PO4 plus Na2HPO4",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "anhydrous",
+            "formula": "NaH2PO4",
+            "molar_mass_g_per_mol": 119.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "monohydrate",
+            "formula": "NaH2PO4·H2O",
+            "molar_mass_g_per_mol": 137.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "dihydrate",
+            "formula": "NaH2PO4·2H2O",
+            "molar_mass_g_per_mol": 156.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "anhydrous",
+            "formula": "K2HPO4",
+            "molar_mass_g_per_mol": 174.18,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "trihydrate",
+            "formula": "K2HPO4·3H2O",
+            "molar_mass_g_per_mol": 228.22,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Mix the tabulated portions of 0.2 M sodium dibasic and monobasic phosphate stock. Dilute the combined 50 mL portion to 100 mL.",
+    "storage_and_stability": null,
+    "known_variants": "pH 5.8-8.0 at 25 °C in S03",
+    "source_ids": "S03",
+    "ph_temperature_note": "Temperature specified for the linked pH mixing table; target pH depends on row.",
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "potassium-phosphate",
+    "name": "Potassium phosphate",
+    "aliases": "Potassium phosphate assay buffer",
+    "field": "biochemistry",
+    "purpose": "Assay buffer",
+    "concentration_basis": "0.1 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": 25,
+    "components": [
+      {
+        "name": "Total phosphate",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "KH2PO4 plus K2HPO4",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "anhydrous",
+            "formula": "NaH2PO4",
+            "molar_mass_g_per_mol": 119.98,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "monohydrate",
+            "formula": "NaH2PO4·H2O",
+            "molar_mass_g_per_mol": 137.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaH2PO4",
+            "form": "dihydrate",
+            "formula": "NaH2PO4·2H2O",
+            "molar_mass_g_per_mol": 156.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "anhydrous",
+            "formula": "K2HPO4",
+            "molar_mass_g_per_mol": 174.18,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "K2HPO4",
+            "form": "trihydrate",
+            "formula": "K2HPO4·3H2O",
+            "molar_mass_g_per_mol": 228.22,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Combine the tabulated volumes of 1 M potassium dibasic and monobasic phosphate stock, then dilute the mixture to 1 L.",
+    "storage_and_stability": null,
+    "known_variants": "S08 tabulation uses apparent pK 6.86",
+    "source_ids": "S08",
+    "ph_temperature_note": "Temperature specified for the linked pH mixing table; target pH depends on row.",
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "citrate",
+    "name": "Citrate",
+    "aliases": "Citric acid-trisodium citrate",
+    "field": "biochemistry",
+    "purpose": "Assay buffer",
+    "concentration_basis": "0.1 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Total citrate",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "citric acid monohydrate plus trisodium citrate dihydrate",
+        "available_forms": [
+          {
+            "reagent": "Citric acid",
+            "form": "anhydrous",
+            "formula": "C6H8O7",
+            "molar_mass_g_per_mol": 192.12,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Citric acid",
+            "form": "monohydrate",
+            "formula": "C6H8O7·H2O",
+            "molar_mass_g_per_mol": 210.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Trisodium citrate",
+            "form": "anhydrous",
+            "formula": "C6H5Na3O7",
+            "molar_mass_g_per_mol": 258.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Trisodium citrate",
+            "form": "dihydrate",
+            "formula": "C6H5Na3O7·2H2O",
+            "molar_mass_g_per_mol": 294.1,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Mix 0.1 M citric acid and 0.1 M trisodium citrate stocks in the Sigma table proportions. Use equal stock molarity and the table's 100 mL combined basis.",
+    "storage_and_stability": null,
+    "known_variants": "S05 has a separate 0.05 M table",
+    "source_ids": "S03;S05",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "acetate",
+    "name": "Acetate",
+    "aliases": "Acetic acid-sodium acetate",
+    "field": "biochemistry",
+    "purpose": "Assay buffer",
+    "concentration_basis": "0.2 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": 18,
+    "components": [
+      {
+        "name": "Total acetate",
+        "final_concentration": 200,
+        "unit": "mM",
+        "form_used": "acetic acid plus sodium acetate trihydrate",
+        "available_forms": [
+          {
+            "reagent": "Acetic acid",
+            "form": "glacial",
+            "formula": "C2H4O2",
+            "molar_mass_g_per_mol": 60.05,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Sodium acetate",
+            "form": "anhydrous",
+            "formula": "C2H3NaO2",
+            "molar_mass_g_per_mol": 82.03,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Sodium acetate",
+            "form": "trihydrate",
+            "formula": "C2H3NaO2·3H2O",
+            "molar_mass_g_per_mol": 136.08,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Mix 0.2 M sodium acetate and 0.2 M acetic acid stocks according to the 18 °C table. The two portions total 100 mL.",
+    "storage_and_stability": null,
+    "known_variants": "S03 table at 18 °C",
+    "source_ids": "S03",
+    "ph_temperature_note": "Temperature specified for the linked pH mixing table; target pH depends on row.",
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "carbonate",
+    "name": "Carbonate-bicarbonate",
+    "aliases": "Sodium carbonate buffer",
+    "field": "biochemistry",
+    "purpose": "Alkaline assay buffer",
+    "concentration_basis": "0.1 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Total inorganic carbon",
+        "final_concentration": 100,
+        "unit": "mM",
+        "form_used": "Na2CO3 decahydrate plus NaHCO3",
+        "available_forms": [
+          {
+            "reagent": "Na2CO3",
+            "form": "anhydrous",
+            "formula": "Na2CO3",
+            "molar_mass_g_per_mol": 105.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2CO3",
+            "form": "monohydrate",
+            "formula": "Na2CO3·H2O",
+            "molar_mass_g_per_mol": 124,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2CO3",
+            "form": "decahydrate",
+            "formula": "Na2CO3·10H2O",
+            "molar_mass_g_per_mol": 286.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "NaHCO3",
+            "form": "anhydrous",
+            "formula": "NaHCO3",
+            "molar_mass_g_per_mol": 84.01,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": "Use the source proportions for the stated total. A single mass cannot specify the mixture."
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Mix 0.1 M carbonate and 0.1 M bicarbonate stocks in the tabulated proportions for the measurement temperature. Use the 100 mL combined basis.",
+    "storage_and_stability": null,
+    "known_variants": "Open-air CO2 exchange can shift pH",
+    "source_ids": "S03",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "gly-hcl",
+    "name": "Glycine-HCl",
+    "aliases": "Acidic glycine",
+    "field": "biochemistry",
+    "purpose": "Acidic assay buffer",
+    "concentration_basis": "0.05 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Glycine",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Glycine",
+            "form": "free amino acid",
+            "formula": "C2H5NO2",
+            "molar_mass_g_per_mol": 75.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Mix 50 mL of 0.2 M glycine with the tabulated volume of 0.2 M HCl, then dilute to 200 mL.",
+    "storage_and_stability": null,
+    "known_variants": "See source table",
+    "source_ids": "S05",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "gly-naoh",
+    "name": "Glycine-NaOH",
+    "aliases": "Alkaline glycine",
+    "field": "biochemistry",
+    "purpose": "Alkaline assay buffer",
+    "concentration_basis": "0.05 M working",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Glycine",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Glycine",
+            "form": "free amino acid",
+            "formula": "C2H5NO2",
+            "molar_mass_g_per_mol": 75.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "NaOH",
+    "preparation_summary": "Mix 50 mL of 0.2 M glycine with the tabulated volume of 0.2 M NaOH, then dilute to 200 mL.",
+    "storage_and_stability": null,
+    "known_variants": "See source table",
+    "source_ids": "S05",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "mcilvaine",
+    "name": "McIlvaine citrate-phosphate",
+    "aliases": "McIlvaine buffer",
+    "field": "biochemistry",
+    "purpose": "Broad pH range",
+    "concentration_basis": "Working mix",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Citric acid",
+        "final_concentration": null,
+        "unit": "mM",
+        "form_used": "0.1 M stock",
+        "available_forms": [
+          {
+            "reagent": "Citric acid",
+            "form": "anhydrous",
+            "formula": "C6H8O7",
+            "molar_mass_g_per_mol": 192.12,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Citric acid",
+            "form": "monohydrate",
+            "formula": "C6H8O7·H2O",
+            "molar_mass_g_per_mol": 210.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": null,
+        "unit": "mM",
+        "form_used": "0.2 M stock",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Stock mixing",
+    "preparation_summary": "Combine the original table's 0.2 M disodium phosphate and 0.1 M citric acid portions. Their combined volume is 20 mL.",
+    "storage_and_stability": null,
+    "known_variants": "Final concentrations depend on pH; use Table I",
+    "source_ids": "S07",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "britton-robinson",
+    "name": "Britton-Robinson universal buffer",
+    "aliases": "BR buffer",
+    "field": "biochemistry",
+    "purpose": "Broad pH range",
+    "concentration_basis": "Acid pre-mix",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Acetic acid",
+        "final_concentration": 40,
+        "unit": "mM",
+        "form_used": "acid",
+        "available_forms": [
+          {
+            "reagent": "Acetic acid",
+            "form": "glacial",
+            "formula": "C2H4O2",
+            "molar_mass_g_per_mol": 60.05,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Boric acid",
+        "final_concentration": 40,
+        "unit": "mM",
+        "form_used": "acid",
+        "available_forms": [
+          {
+            "reagent": "Boric acid",
+            "form": "free acid",
+            "formula": "H3BO3",
+            "molar_mass_g_per_mol": 61.83,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Phosphoric acid",
+        "final_concentration": 40,
+        "unit": "mM",
+        "form_used": "acid",
+        "available_forms": [
+          {
+            "reagent": "Phosphoric acid",
+            "form": "H3PO4 solute",
+            "formula": "H3PO4",
+            "molar_mass_g_per_mol": 97.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "NaOH",
+    "preparation_summary": "Prepare the three-acid premix in water at the listed concentrations. Add NaOH to the selected pH and record the added volume because it changes the final concentrations.",
+    "storage_and_stability": null,
+    "known_variants": "Concentrations listed for untitrated premix; final values depend on titrant dilution",
+    "source_ids": "S23",
+    "ph_temperature_note": null,
+    "ph_input_mode": "table_or_protocol"
+  },
+  {
+    "id": "hepes-hbs",
+    "name": "HEPES-buffered saline",
+    "aliases": "HBS",
+    "field": "cell culture",
+    "purpose": "Preparation-specific saline",
+    "concentration_basis": "2×",
+    "target_ph": 7,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "HEPES",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "form not stated",
+        "available_forms": [
+          {
+            "reagent": "HEPES",
+            "form": "free acid",
+            "formula": "C8H18N2O4S",
+            "molar_mass_g_per_mol": 238.3,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "HEPES",
+            "form": "sodium salt",
+            "formula": "C8H17N2NaO4S",
+            "molar_mass_g_per_mol": 260.29,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 280,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 10,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Dextrose",
+        "final_concentration": 12,
+        "unit": "mM",
+        "form_used": "form not stated",
+        "available_forms": [
+          {
+            "reagent": "Dextrose",
+            "form": "anhydrous",
+            "formula": "C6H12O6",
+            "molar_mass_g_per_mol": 180.16,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Dextrose",
+            "form": "monohydrate",
+            "formula": "C6H12O6·H2O",
+            "molar_mass_g_per_mol": 198.17,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 1.5,
+        "unit": "mM",
+        "form_used": "hydrate not stated",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Manufacturer formulation",
+    "preparation_summary": "Use the J62623 concentrate at its stated 2× strength and follow the intended working dilution. The certificate gives the composition and pH, with compounding order and titrant unspecified.",
+    "storage_and_stability": null,
+    "known_variants": "Thermo/Alfa Aesar J62623; 2× calcium phosphate transfection formulation.",
+    "source_ids": "S25",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "media-p",
+    "name": "M9 phosphate salts",
+    "aliases": "M9 minimal medium buffering salts",
+    "field": "microbiology",
+    "purpose": "Medium pH control",
+    "concentration_basis": "1× medium",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 6,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 3,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Fixed medium salt formulation",
+    "preparation_summary": "Dissolve the two phosphate salts with the other specified M9 salts. Use the medium protocol's final volume and separately prepared additions.",
+    "storage_and_stability": null,
+    "known_variants": "Phosphate subsystem only; full medium has additional ingredients. Hydrate changes require a mass conversion.",
+    "source_ids": "S26",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "pbs-csh-1x",
+    "name": "Cold Spring Harbor PBS 1×",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "1×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 8,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 0.2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 1.44,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 0.24,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Dissolve the four salts in about 80% of the water. Set pH with HCl, bring to 1 L and sterilize as directed by the protocol.",
+    "storage_and_stability": null,
+    "known_variants": "pH 7.2 is also specified when required.",
+    "source_ids": "R1",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "pbs-csh-10x",
+    "name": "Cold Spring Harbor PBS 10×",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "10×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "NaCl",
+        "final_concentration": 80,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KCl",
+        "final_concentration": 2,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "KCl",
+            "form": "anhydrous",
+            "formula": "KCl",
+            "molar_mass_g_per_mol": 74.55,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Na2HPO4",
+        "final_concentration": 14.4,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "Na2HPO4",
+            "form": "anhydrous",
+            "formula": "Na2HPO4",
+            "molar_mass_g_per_mol": 141.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dihydrate",
+            "formula": "Na2HPO4·2H2O",
+            "molar_mass_g_per_mol": 177.99,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "heptahydrate",
+            "formula": "Na2HPO4·7H2O",
+            "molar_mass_g_per_mol": 268.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Na2HPO4",
+            "form": "dodecahydrate",
+            "formula": "Na2HPO4·12H2O",
+            "molar_mass_g_per_mol": 358.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "KH2PO4",
+        "final_concentration": 2.4,
+        "unit": "g/L",
+        "form_used": "anhydrous",
+        "available_forms": [
+          {
+            "reagent": "KH2PO4",
+            "form": "anhydrous",
+            "formula": "KH2PO4",
+            "molar_mass_g_per_mol": 136.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Dissolve the four salts in about 80% of the water. Set pH with HCl, bring to 1 L and sterilize as directed by the protocol.",
+    "storage_and_stability": null,
+    "known_variants": "pH 7.2 is also specified when required.",
+    "source_ids": "R1",
+    "ph_temperature_note": "Measurement temperature not stated by recipe source.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tbs-50",
+    "name": "Bio-Rad TBS (50 mM Tris)",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "1×",
+    "target_ph": 7.4,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "Tris-HCl stock",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 150,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Preset Tris-HCl stock",
+    "preparation_summary": "Prepare Bio-Rad's 10× TBS from 500 mM pH 7.4 Tris-HCl and 1.5 M NaCl. Dilute one part with nine parts water.",
+    "storage_and_stability": null,
+    "known_variants": "This working strength is derived from the Bio-Rad 10× formulation.",
+    "source_ids": "S13",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tbs-20",
+    "name": "Abcam TBS (20 mM Tris)",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "1×",
+    "target_ph": 7.6,
+    "ph_at_temperature_C": "not given by source",
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 20,
+        "unit": "mM",
+        "form_used": "Tris base from stock",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "NaCl",
+        "final_concentration": 150,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "NaCl",
+            "form": "anhydrous",
+            "formula": "NaCl",
+            "molar_mass_g_per_mol": 58.44,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "HCl",
+    "preparation_summary": "Dissolve Tris base and NaCl for the stock and set pH with HCl. Use one part of the 10× stock with nine parts water, then recheck and set pH 7.6.",
+    "storage_and_stability": null,
+    "known_variants": "Abcam immunoblot variant.",
+    "source_ids": "R2",
+    "ph_temperature_note": "Tris pH depends on temperature. Use the intended measurement temperature; the recipe does not specify a numerical temperature.",
+    "ph_input_mode": "source_target"
+  },
+  {
+    "id": "tbe-10x",
+    "name": "MilliporeSigma TBE stock",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "10×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 108,
+        "unit": "g/L",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Boric acid",
+        "final_concentration": 55,
+        "unit": "g/L",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Boric acid",
+            "form": "free acid",
+            "formula": "H3BO3",
+            "molar_mass_g_per_mol": 61.83,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 20,
+        "unit": "mM",
+        "form_used": "0.5 M pH 8 stock",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dissolve Tris base and boric acid in water, add 40 mL of 0.5 M EDTA per litre, then make up to volume.",
+    "storage_and_stability": null,
+    "known_variants": "10×; dilute to assay strength.",
+    "source_ids": "R3",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "tae-50x",
+    "name": "MilliporeSigma TAE stock",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "50×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 242,
+        "unit": "g/L",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Acetic acid",
+        "final_concentration": 57.1,
+        "unit": "mL/L",
+        "form_used": "glacial acetic acid",
+        "available_forms": [
+          {
+            "reagent": "Acetic acid",
+            "form": "glacial",
+            "formula": "C2H4O2",
+            "molar_mass_g_per_mol": 60.05,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "EDTA",
+        "final_concentration": 50,
+        "unit": "mM",
+        "form_used": "0.5 M pH 8 stock",
+        "available_forms": [
+          {
+            "reagent": "EDTA",
+            "form": "free acid",
+            "formula": "C10H16N2O8",
+            "molar_mass_g_per_mol": 292.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium anhydrous",
+            "formula": "C10H14N2Na2O8",
+            "molar_mass_g_per_mol": 336.21,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "EDTA",
+            "form": "disodium dihydrate",
+            "formula": "C10H14N2Na2O8·2H2O",
+            "molar_mass_g_per_mol": 372.24,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dissolve Tris base in water, add glacial acetic acid, then add 100 mL of 0.5 M EDTA per litre and make up to volume.",
+    "storage_and_stability": null,
+    "known_variants": "50×; dilute to assay strength.",
+    "source_ids": "R3",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "running-10x",
+    "name": "Bio-Rad SDS–PAGE running buffer",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "10×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Tris",
+        "final_concentration": 250,
+        "unit": "mM",
+        "form_used": "free base",
+        "available_forms": [
+          {
+            "reagent": "Tris",
+            "form": "free base",
+            "formula": "C4H11NO3",
+            "molar_mass_g_per_mol": 121.14,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Tris",
+            "form": "hydrochloride",
+            "formula": "C4H12ClNO3",
+            "molar_mass_g_per_mol": 157.6,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycine",
+        "final_concentration": 1920,
+        "unit": "mM",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Glycine",
+            "form": "free amino acid",
+            "formula": "C2H5NO2",
+            "molar_mass_g_per_mol": 75.07,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "SDS",
+        "final_concentration": 1,
+        "unit": "percent w/v",
+        "form_used": "sodium salt",
+        "available_forms": [
+          {
+            "reagent": "SDS",
+            "form": "sodium salt",
+            "formula": "C12H25NaO4S",
+            "molar_mass_g_per_mol": 288.38,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not adjusted",
+    "preparation_summary": "Dissolve Tris base and glycine in water, add SDS and bring to volume. Dilute 1 part stock with 9 parts water for use.",
+    "storage_and_stability": null,
+    "known_variants": "Nominal pH approximately 8.3; do not titrate.",
+    "source_ids": "R4",
+    "ph_temperature_note": "Do not adjust final buffer pH. Tris pH depends on measurement temperature.",
+    "ph_input_mode": "not_adjusted"
+  },
+  {
+    "id": "dna-dye-6x",
+    "name": "BioFACT 6× DNA loading dye (commercial product)",
+    "aliases": null,
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "6×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Bromophenol blue",
+        "final_concentration": 0.25,
+        "unit": "percent",
+        "form_used": "dye form not specified",
+        "available_forms": [
+          {
+            "reagent": "Bromophenol blue",
+            "form": "free acid",
+            "formula": "C19H10Br4O5S",
+            "molar_mass_g_per_mol": 669.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Bromophenol blue",
+            "form": "sodium salt",
+            "formula": "C19H9Br4NaO5S",
+            "molar_mass_g_per_mol": 691.94,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "DMSO",
+        "final_concentration": 0.625,
+        "unit": "percent",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "DMSO",
+            "form": "neat",
+            "formula": "C2H6OS",
+            "molar_mass_g_per_mol": 78.13,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Glycerol",
+        "final_concentration": 30,
+        "unit": "percent",
+        "form_used": "liquid",
+        "available_forms": [
+          {
+            "reagent": "Glycerol",
+            "form": "neat",
+            "formula": "C3H8O3",
+            "molar_mass_g_per_mol": 92.09,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not applicable",
+    "preparation_summary": "Use the supplied concentrate at one part dye to five parts DNA sample. Preparation order and percentage bases were not specified.",
+    "storage_and_stability": null,
+    "known_variants": "Commercial BioFACT product; molecular forms and percentage bases are not fully specified.",
+    "source_ids": "R5",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  },
+  {
+    "id": "dna-dye-6x-classic-sucrose",
+    "name": "Classic 6× DNA gel-loading buffer I (sucrose)",
+    "aliases": "Sambrook–Russell Type I",
+    "field": "molecular biology",
+    "purpose": "Protocol-specific stock or working buffer",
+    "concentration_basis": "6×",
+    "target_ph": null,
+    "ph_at_temperature_C": null,
+    "components": [
+      {
+        "name": "Bromophenol blue",
+        "final_concentration": 0.25,
+        "unit": "percent w/v",
+        "form_used": "bromophenol blue dye",
+        "available_forms": [
+          {
+            "reagent": "Bromophenol blue",
+            "form": "free acid",
+            "formula": "C19H10Br4O5S",
+            "molar_mass_g_per_mol": 669.96,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          },
+          {
+            "reagent": "Bromophenol blue",
+            "form": "sodium salt",
+            "formula": "C19H9Br4NaO5S",
+            "molar_mass_g_per_mol": 691.94,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Xylene cyanol FF",
+        "final_concentration": 0.25,
+        "unit": "percent w/v",
+        "form_used": "xylene cyanol FF dye",
+        "available_forms": [
+          {
+            "reagent": "Xylene cyanol FF",
+            "form": "sodium salt",
+            "formula": "C25H27N2NaO6S2",
+            "molar_mass_g_per_mol": 538.61,
+            "source_id": "R6",
+            "conversion_rule": "Use only the matching reagent identity. Counterion or protonation substitutions require a source-supported recipe and pH route."
+          }
+        ],
+        "form_notes": null
+      },
+      {
+        "name": "Sucrose",
+        "final_concentration": 40,
+        "unit": "percent w/v",
+        "form_used": "solid",
+        "available_forms": [
+          {
+            "reagent": "Sucrose",
+            "form": "anhydrous",
+            "formula": "C12H22O11",
+            "molar_mass_g_per_mol": 342.3,
+            "source_id": "R6",
+            "conversion_rule": "Use the specified mass per final volume."
+          }
+        ],
+        "form_notes": null
+      }
+    ],
+    "how_ph_is_set": "Not applicable",
+    "preparation_summary": "Dissolve sucrose and the two dyes in water, then make up to the desired final volume. Use one part 6× dye per five parts DNA sample.",
+    "storage_and_stability": "Store at 4 °C.",
+    "known_variants": "Aqueous sucrose-based formulation from Table A1-6.",
+    "source_ids": "R8",
+    "ph_temperature_note": null,
+    "ph_input_mode": "source_defined"
+  }
+]

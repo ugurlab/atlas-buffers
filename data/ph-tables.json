@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "sodium-phosphate",
+    "system": "sodium-phosphate",
+    "title": "Na2HPO4–NaH2PO4 buffer, pH 5.8–8.0",
+    "source": {
+      "reference": "MilliporeSigma. Buffer Reference Center, Dawson-attributed sections where indicated. Accessed 2026-12-13.",
+      "page_or_table": "Na2HPO4–NaH2PO4 buffer, pH 5.8–8.0",
+      "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-concentration-and-buffer-exchange/buffer-reference-center"
+    },
+    "kind": "unreported",
+    "kind_notes": "Published pH table; provenance does not explicitly identify the pH rows as measured or calculated.",
+    "temperature_C": [
+      25
+    ],
+    "nominal_total_buffer_mM": 100,
+    "stocks": [
+      {
+        "name": "Disodium hydrogen phosphate",
+        "concentration_M": 0.2,
+        "chemical_form": "Na2HPO4·2H2O",
+        "molar_mass_g_mol": 178.05,
+        "role": "basic"
+      },
+      {
+        "name": "Sodium dihydrogen phosphate",
+        "concentration_M": 0.2,
+        "chemical_form": "NaH2PO4·H2O",
+        "molar_mass_g_mol": 138.01,
+        "role": "acidic"
+      }
+    ],
+    "water_instruction": "Use water to make up to final volume when water is specified. The nominal water entry is final volume minus stock volumes, not a substitute for the final-volume mark.",
+    "notes": "Source also specifies alternative phosphate hydrates for stock preparation; preserve stock molarity.",
+    "checked_rows": 12,
+    "checked_ph_values": 12,
+    "differences_found": 0,
+    "rows": [
+      {
+        "source_row": 1,
+        "temperature_C": 25,
+        "ph": 5.8,
+        "stock_a_mL": 4,
+        "stock_b_mL": 46,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 25,
+        "ph": 6,
+        "stock_a_mL": 6.15,
+        "stock_b_mL": 43.85,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 25,
+        "ph": 6.2,
+        "stock_a_mL": 9.25,
+        "stock_b_mL": 40.75,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 25,
+        "ph": 6.4,
+        "stock_a_mL": 13.25,
+        "stock_b_mL": 36.75,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 25,
+        "ph": 6.6,
+        "stock_a_mL": 18.75,
+        "stock_b_mL": 31.25,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 25,
+        "ph": 6.8,
+        "stock_a_mL": 24.5,
+        "stock_b_mL": 25.5,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 25,
+        "ph": 7,
+        "stock_a_mL": 30.5,
+        "stock_b_mL": 19.5,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 25,
+        "ph": 7.2,
+        "stock_a_mL": 36,
+        "stock_b_mL": 14,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 25,
+        "ph": 7.4,
+        "stock_a_mL": 40.5,
+        "stock_b_mL": 9.5,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 25,
+        "ph": 7.6,
+        "stock_a_mL": 43.5,
+        "stock_b_mL": 6.5,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 25,
+        "ph": 7.8,
+        "stock_a_mL": 45.75,
+        "stock_b_mL": 4.25,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 12,
+        "temperature_C": 25,
+        "ph": 8,
+        "stock_a_mL": 47.35,
+        "stock_b_mL": 2.65,
+        "water_mL_nominal": 50,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      }
+    ]
+  },
+  {
+    "id": "potassium-phosphate",
+    "system": "potassium-phosphate",
+    "title": "Preparation of 0.1 M potassium phosphate buffer at 25 °C",
+    "source": {
+      "reference": "University of Nebraska–Lincoln, Cahoon Lab. Phosphate buffer. Credits Cold Spring Harbor Protocols.",
+      "page_or_table": "p. 1, potassium phosphate 0.1 M table",
+      "link": "https://cahoonlab.unl.edu/sites/unl.edu.ianr.biochemistry.cahoon-lab/files/media/file/phosphate%2520buffer.pdf"
+    },
+    "kind": "calculated",
+    "kind_notes": "pH source explicitly calculated.",
+    "temperature_C": [
+      25
+    ],
+    "nominal_total_buffer_mM": 100,
+    "stocks": [
+      {
+        "name": "Dipotassium hydrogen phosphate",
+        "concentration_M": 1,
+        "chemical_form": "K2HPO4, anhydrous",
+        "molar_mass_g_mol": 174.18,
+        "role": "basic"
+      },
+      {
+        "name": "Potassium dihydrogen phosphate",
+        "concentration_M": 1,
+        "chemical_form": "KH2PO4, anhydrous",
+        "molar_mass_g_mol": 136.09,
+        "role": "acidic"
+      }
+    ],
+    "water_instruction": "Use water to make up to final volume when water is specified. The nominal water entry is final volume minus stock volumes, not a substitute for the final-volume mark.",
+    "notes": "The source explicitly calculates pH using Henderson–Hasselbalch with apparent pK′ 6.86. Use only as a labelled calculated-source table.",
+    "checked_rows": 12,
+    "checked_ph_values": 12,
+    "differences_found": 0,
+    "rows": [
+      {
+        "source_row": 1,
+        "temperature_C": 25,
+        "ph": 5.8,
+        "stock_a_mL": 8.5,
+        "stock_b_mL": 91.5,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 25,
+        "ph": 6,
+        "stock_a_mL": 13.2,
+        "stock_b_mL": 86.8,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 25,
+        "ph": 6.2,
+        "stock_a_mL": 19.2,
+        "stock_b_mL": 80.8,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 25,
+        "ph": 6.4,
+        "stock_a_mL": 27.8,
+        "stock_b_mL": 72.2,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 25,
+        "ph": 6.6,
+        "stock_a_mL": 38.1,
+        "stock_b_mL": 61.9,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 25,
+        "ph": 6.8,
+        "stock_a_mL": 49.7,
+        "stock_b_mL": 50.3,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 25,
+        "ph": 7,
+        "stock_a_mL": 61.5,
+        "stock_b_mL": 38.5,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 25,
+        "ph": 7.2,
+        "stock_a_mL": 71.7,
+        "stock_b_mL": 28.3,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 25,
+        "ph": 7.4,
+        "stock_a_mL": 80.2,
+        "stock_b_mL": 19.8,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 25,
+        "ph": 7.6,
+        "stock_a_mL": 86.6,
+        "stock_b_mL": 13.4,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 25,
+        "ph": 7.8,
+        "stock_a_mL": 90.8,
+        "stock_b_mL": 9.2,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 12,
+        "temperature_C": 25,
+        "ph": 8,
+        "stock_a_mL": 94,
+        "stock_b_mL": 6,
+        "water_mL_nominal": 900,
+        "final_mL": 1000,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      }
+    ]
+  },
+  {
+    "id": "acetate",
+    "system": "acetate",
+    "title": "Sodium acetate–acetic acid buffer, pH 3.7–5.6",
+    "source": {
+      "reference": "MilliporeSigma. Buffer Reference Center, Dawson-attributed sections where indicated. Accessed 2026-12-13.",
+      "page_or_table": "Sodium acetate–acetic acid buffer, pH 3.7–5.6",
+      "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-concentration-and-buffer-exchange/buffer-reference-center"
+    },
+    "kind": "unreported",
+    "kind_notes": "Published pH table; provenance does not explicitly identify the pH rows as measured or calculated.",
+    "temperature_C": [
+      18
+    ],
+    "nominal_total_buffer_mM": 200,
+    "stocks": [
+      {
+        "name": "Sodium acetate",
+        "concentration_M": 0.2,
+        "chemical_form": "CH3COONa·3H2O",
+        "molar_mass_g_mol": 136.09,
+        "role": "basic"
+      },
+      {
+        "name": "Acetic acid",
+        "concentration_M": 0.2,
+        "chemical_form": "CH3COOH, aqueous stock from glacial acid",
+        "molar_mass_g_mol": 60.05,
+        "role": "acidic"
+      }
+    ],
+    "water_instruction": "Use water to make up to final volume when water is specified. The nominal water entry is final volume minus stock volumes, not a substitute for the final-volume mark.",
+    "notes": "Mix the two stocks; their volumes sum to 100 mL. No additional water in the source recipe.",
+    "checked_rows": 11,
+    "checked_ph_values": 11,
+    "differences_found": 0,
+    "rows": [
+      {
+        "source_row": 1,
+        "temperature_C": 18,
+        "ph": 3.7,
+        "stock_a_mL": 10,
+        "stock_b_mL": 90,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 18,
+        "ph": 3.8,
+        "stock_a_mL": 12,
+        "stock_b_mL": 88,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 18,
+        "ph": 4,
+        "stock_a_mL": 18,
+        "stock_b_mL": 82,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 18,
+        "ph": 4.2,
+        "stock_a_mL": 26.5,
+        "stock_b_mL": 73.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 18,
+        "ph": 4.4,
+        "stock_a_mL": 37,
+        "stock_b_mL": 63,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 18,
+        "ph": 4.6,
+        "stock_a_mL": 49,
+        "stock_b_mL": 51,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 18,
+        "ph": 4.8,
+        "stock_a_mL": 59,
+        "stock_b_mL": 41,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 18,
+        "ph": 5,
+        "stock_a_mL": 70,
+        "stock_b_mL": 30,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 18,
+        "ph": 5.2,
+        "stock_a_mL": 79,
+        "stock_b_mL": 21,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 18,
+        "ph": 5.4,
+        "stock_a_mL": 86,
+        "stock_b_mL": 14,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 18,
+        "ph": 5.6,
+        "stock_a_mL": 91,
+        "stock_b_mL": 9,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      }
+    ]
+  },
+  {
+    "id": "citrate",
+    "system": "citrate",
+    "title": "Citric acid–sodium citrate buffer, pH 3.0–6.2",
+    "source": {
+      "reference": "MilliporeSigma. Buffer Reference Center, Dawson-attributed sections where indicated. Accessed 2026-12-13.",
+      "page_or_table": "Citric acid–sodium citrate buffer, pH 3.0–6.2",
+      "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-concentration-and-buffer-exchange/buffer-reference-center"
+    },
+    "kind": "unreported",
+    "kind_notes": "Published pH table; provenance does not explicitly identify the pH rows as measured or calculated.",
+    "temperature_C": [
+      null
+    ],
+    "nominal_total_buffer_mM": 100,
+    "stocks": [
+      {
+        "name": "Citric acid",
+        "concentration_M": 0.1,
+        "chemical_form": "C6H8O7·H2O",
+        "molar_mass_g_mol": 210.14,
+        "role": "acidic"
+      },
+      {
+        "name": "Trisodium citrate",
+        "concentration_M": 0.1,
+        "chemical_form": "Na3C6H5O7·2H2O",
+        "molar_mass_g_mol": 294.12,
+        "role": "basic"
+      }
+    ],
+    "water_instruction": "Use water to make up to final volume when water is specified. The nominal water entry is final volume minus stock volumes, not a substitute for the final-volume mark.",
+    "notes": "Temperature not stated. The separate Gomori recipe is excluded. Its 1955 primary edition, p. 140, Table 5, prints 9.5 mL citric acid and 41.5 mL sodium citrate at pH 6.0, totaling 51.0 mL before dilution to 100 mL. The handbook reprint agrees. No correction was assumed.",
+    "checked_rows": 17,
+    "checked_ph_values": 17,
+    "differences_found": 0,
+    "rows": [
+      {
+        "source_row": 1,
+        "temperature_C": null,
+        "ph": 3,
+        "stock_a_mL": 82,
+        "stock_b_mL": 18,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 2,
+        "temperature_C": null,
+        "ph": 3.2,
+        "stock_a_mL": 77.5,
+        "stock_b_mL": 22.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 3,
+        "temperature_C": null,
+        "ph": 3.4,
+        "stock_a_mL": 73,
+        "stock_b_mL": 27,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 4,
+        "temperature_C": null,
+        "ph": 3.6,
+        "stock_a_mL": 68.5,
+        "stock_b_mL": 31.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 5,
+        "temperature_C": null,
+        "ph": 3.8,
+        "stock_a_mL": 63.5,
+        "stock_b_mL": 36.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 6,
+        "temperature_C": null,
+        "ph": 4,
+        "stock_a_mL": 59,
+        "stock_b_mL": 41,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 7,
+        "temperature_C": null,
+        "ph": 4.2,
+        "stock_a_mL": 54,
+        "stock_b_mL": 46,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 8,
+        "temperature_C": null,
+        "ph": 4.4,
+        "stock_a_mL": 49.5,
+        "stock_b_mL": 50.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 9,
+        "temperature_C": null,
+        "ph": 4.6,
+        "stock_a_mL": 44.5,
+        "stock_b_mL": 55.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 10,
+        "temperature_C": null,
+        "ph": 4.8,
+        "stock_a_mL": 40,
+        "stock_b_mL": 60,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 11,
+        "temperature_C": null,
+        "ph": 5,
+        "stock_a_mL": 35,
+        "stock_b_mL": 65,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 12,
+        "temperature_C": null,
+        "ph": 5.2,
+        "stock_a_mL": 30.5,
+        "stock_b_mL": 69.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 13,
+        "temperature_C": null,
+        "ph": 5.4,
+        "stock_a_mL": 25.5,
+        "stock_b_mL": 74.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 14,
+        "temperature_C": null,
+        "ph": 5.6,
+        "stock_a_mL": 21,
+        "stock_b_mL": 79,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 15,
+        "temperature_C": null,
+        "ph": 5.8,
+        "stock_a_mL": 16,
+        "stock_b_mL": 84,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 16,
+        "temperature_C": null,
+        "ph": 6,
+        "stock_a_mL": 11.5,
+        "stock_b_mL": 88.5,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      },
+      {
+        "source_row": 17,
+        "temperature_C": null,
+        "ph": 6.2,
+        "stock_a_mL": 8,
+        "stock_b_mL": 92,
+        "water_mL_nominal": 0,
+        "final_mL": 100,
+        "source_mass_a_g_L": null,
+        "source_mass_b_g_L": null
+      }
+    ],
+    "additional_source_checks": [
+      {
+        "reference": "Gomori G. Preparation of Buffers for Use in Enzyme Studies. Methods Enzymol. 1955;1:138–146.",
+        "page_or_table": "p. 140, Table 5, pH 6.0",
+        "link": "https://diverdi.colostate.edu/C431/experiments/determination%20of%20the%20pKa%20of%20a%20weak%20acid/references/meth_in_enzymol_1955_v1_p138.pdf#page=3",
+        "result": "9.5 + 41.5 = 51.0 mL before dilution to 100 mL"
+      }
+    ]
+  },
+  {
+    "id": "tris-hcl",
+    "system": "Tris",
+    "title": "Tris or Trizma buffer preparation — pH vs temperature",
+    "source": {
+      "reference": "MilliporeSigma. Buffer Reference Center, Dawson-attributed sections where indicated. Accessed 2026-12-13.",
+      "page_or_table": "Tris or Trizma buffer preparation — pH vs temperature",
+      "link": "https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/protein-concentration-and-buffer-exchange/buffer-reference-center"
+    },
+    "kind": "unreported",
+    "kind_notes": "Published pH table; provenance does not explicitly identify the pH rows as measured or calculated.",
+    "temperature_C": [
+      5,
+      25,
+      37
+    ],
+    "nominal_total_buffer_mM": 50,
+    "stocks": [
+      {
+        "name": "Tris hydrochloride",
+        "concentration_M": 0.1,
+        "chemical_form": "C4H12ClNO3, anhydrous",
+        "molar_mass_g_mol": 157.6,
+        "role": "acidic"
+      },
+      {
+        "name": "Tris base",
+        "concentration_M": 0.1,
+        "chemical_form": "C4H11NO3, anhydrous",
+        "molar_mass_g_mol": 121.14,
+        "role": "basic"
+      }
+    ],
+    "water_instruction": "Use water to make up to final volume when water is specified. The nominal water entry is final volume minus stock volumes, not a substitute for the final-volume mark.",
+    "notes": "Source gives dry masses in g/L for a nominal 0.05 M solution. Fixed 0.1 M stock volumes are stoichiometric equivalents computed from those published masses and preserve their rounding. Make up to 1 L. Some calculated analytical concentrations differ slightly from nominal due to mass rounding. Select a published temperature only.",
+    "checked_rows": 19,
+    "checked_ph_values": 57,
+    "differences_found": 0,
+    "rows": [
+      {
+        "source_row": 1,
+        "temperature_C": 5,
+        "ph": 7.76,
+        "stock_a_mL": 445.431472,
+        "stock_b_mL": 55.307908,
+        "water_mL_nominal": 499.26062,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 7.02,
+        "source_mass_b_g_L": 0.67
+      },
+      {
+        "source_row": 1,
+        "temperature_C": 25,
+        "ph": 7.2,
+        "stock_a_mL": 445.431472,
+        "stock_b_mL": 55.307908,
+        "water_mL_nominal": 499.26062,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 7.02,
+        "source_mass_b_g_L": 0.67
+      },
+      {
+        "source_row": 1,
+        "temperature_C": 37,
+        "ph": 6.91,
+        "stock_a_mL": 445.431472,
+        "stock_b_mL": 55.307908,
+        "water_mL_nominal": 499.26062,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 7.02,
+        "source_mass_b_g_L": 0.67
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 5,
+        "ph": 7.89,
+        "stock_a_mL": 434.64467,
+        "stock_b_mL": 66.039293,
+        "water_mL_nominal": 499.316037,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.85,
+        "source_mass_b_g_L": 0.8
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 25,
+        "ph": 7.3,
+        "stock_a_mL": 434.64467,
+        "stock_b_mL": 66.039293,
+        "water_mL_nominal": 499.316037,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.85,
+        "source_mass_b_g_L": 0.8
+      },
+      {
+        "source_row": 2,
+        "temperature_C": 37,
+        "ph": 7.02,
+        "stock_a_mL": 434.64467,
+        "stock_b_mL": 66.039293,
+        "water_mL_nominal": 499.316037,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.85,
+        "source_mass_b_g_L": 0.8
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 5,
+        "ph": 7.97,
+        "stock_a_mL": 419.416244,
+        "stock_b_mL": 80.072643,
+        "water_mL_nominal": 500.511113,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.61,
+        "source_mass_b_g_L": 0.97
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 25,
+        "ph": 7.4,
+        "stock_a_mL": 419.416244,
+        "stock_b_mL": 80.072643,
+        "water_mL_nominal": 500.511113,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.61,
+        "source_mass_b_g_L": 0.97
+      },
+      {
+        "source_row": 3,
+        "temperature_C": 37,
+        "ph": 7.12,
+        "stock_a_mL": 419.416244,
+        "stock_b_mL": 80.072643,
+        "water_mL_nominal": 500.511113,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.61,
+        "source_mass_b_g_L": 0.97
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 5,
+        "ph": 8.07,
+        "stock_a_mL": 402.918782,
+        "stock_b_mL": 97.407958,
+        "water_mL_nominal": 499.67326,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.35,
+        "source_mass_b_g_L": 1.18
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 25,
+        "ph": 7.5,
+        "stock_a_mL": 402.918782,
+        "stock_b_mL": 97.407958,
+        "water_mL_nominal": 499.67326,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.35,
+        "source_mass_b_g_L": 1.18
+      },
+      {
+        "source_row": 4,
+        "temperature_C": 37,
+        "ph": 7.22,
+        "stock_a_mL": 402.918782,
+        "stock_b_mL": 97.407958,
+        "water_mL_nominal": 499.67326,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.35,
+        "source_mass_b_g_L": 1.18
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 5,
+        "ph": 8.18,
+        "stock_a_mL": 384.517766,
+        "stock_b_mL": 114.743272,
+        "water_mL_nominal": 500.738962,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.06,
+        "source_mass_b_g_L": 1.39
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 25,
+        "ph": 7.6,
+        "stock_a_mL": 384.517766,
+        "stock_b_mL": 114.743272,
+        "water_mL_nominal": 500.738962,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.06,
+        "source_mass_b_g_L": 1.39
+      },
+      {
+        "source_row": 5,
+        "temperature_C": 37,
+        "ph": 7.3,
+        "stock_a_mL": 384.517766,
+        "stock_b_mL": 114.743272,
+        "water_mL_nominal": 500.738962,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 6.06,
+        "source_mass_b_g_L": 1.39
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 5,
+        "ph": 8.26,
+        "stock_a_mL": 362.944162,
+        "stock_b_mL": 137.031534,
+        "water_mL_nominal": 500.024304,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.72,
+        "source_mass_b_g_L": 1.66
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 25,
+        "ph": 7.7,
+        "stock_a_mL": 362.944162,
+        "stock_b_mL": 137.031534,
+        "water_mL_nominal": 500.024304,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.72,
+        "source_mass_b_g_L": 1.66
+      },
+      {
+        "source_row": 6,
+        "temperature_C": 37,
+        "ph": 7.4,
+        "stock_a_mL": 362.944162,
+        "stock_b_mL": 137.031534,
+        "water_mL_nominal": 500.024304,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.72,
+        "source_mass_b_g_L": 1.66
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 5,
+        "ph": 8.37,
+        "stock_a_mL": 337.563452,
+        "stock_b_mL": 162.62176,
+        "water_mL_nominal": 499.814788,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.32,
+        "source_mass_b_g_L": 1.97
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 25,
+        "ph": 7.8,
+        "stock_a_mL": 337.563452,
+        "stock_b_mL": 162.62176,
+        "water_mL_nominal": 499.814788,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.32,
+        "source_mass_b_g_L": 1.97
+      },
+      {
+        "source_row": 7,
+        "temperature_C": 37,
+        "ph": 7.52,
+        "stock_a_mL": 337.563452,
+        "stock_b_mL": 162.62176,
+        "water_mL_nominal": 499.814788,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 5.32,
+        "source_mass_b_g_L": 1.97
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 5,
+        "ph": 8.48,
+        "stock_a_mL": 309.64467,
+        "stock_b_mL": 189.862968,
+        "water_mL_nominal": 500.492362,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.88,
+        "source_mass_b_g_L": 2.3
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 25,
+        "ph": 7.9,
+        "stock_a_mL": 309.64467,
+        "stock_b_mL": 189.862968,
+        "water_mL_nominal": 500.492362,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.88,
+        "source_mass_b_g_L": 2.3
+      },
+      {
+        "source_row": 8,
+        "temperature_C": 37,
+        "ph": 7.62,
+        "stock_a_mL": 309.64467,
+        "stock_b_mL": 189.862968,
+        "water_mL_nominal": 500.492362,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.88,
+        "source_mass_b_g_L": 2.3
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 5,
+        "ph": 8.58,
+        "stock_a_mL": 281.725888,
+        "stock_b_mL": 218.755159,
+        "water_mL_nominal": 499.518953,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.44,
+        "source_mass_b_g_L": 2.65
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 25,
+        "ph": 8,
+        "stock_a_mL": 281.725888,
+        "stock_b_mL": 218.755159,
+        "water_mL_nominal": 499.518953,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.44,
+        "source_mass_b_g_L": 2.65
+      },
+      {
+        "source_row": 9,
+        "temperature_C": 37,
+        "ph": 7.71,
+        "stock_a_mL": 281.725888,
+        "stock_b_mL": 218.755159,
+        "water_mL_nominal": 499.518953,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.44,
+        "source_mass_b_g_L": 2.65
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 5,
+        "ph": 8.68,
+        "stock_a_mL": 255.076142,
+        "stock_b_mL": 245.170877,
+        "water_mL_nominal": 499.752981,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.02,
+        "source_mass_b_g_L": 2.97
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 25,
+        "ph": 8.1,
+        "stock_a_mL": 255.076142,
+        "stock_b_mL": 245.170877,
+        "water_mL_nominal": 499.752981,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.02,
+        "source_mass_b_g_L": 2.97
+      },
+      {
+        "source_row": 10,
+        "temperature_C": 37,
+        "ph": 7.8,
+        "stock_a_mL": 255.076142,
+        "stock_b_mL": 245.170877,
+        "water_mL_nominal": 499.752981,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 4.02,
+        "source_mass_b_g_L": 2.97
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 5,
+        "ph": 8.78,
+        "stock_a_mL": 224.619289,
+        "stock_b_mL": 275.71405,
+        "water_mL_nominal": 499.666661,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.54,
+        "source_mass_b_g_L": 3.34
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 25,
+        "ph": 8.2,
+        "stock_a_mL": 224.619289,
+        "stock_b_mL": 275.71405,
+        "water_mL_nominal": 499.666661,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.54,
+        "source_mass_b_g_L": 3.34
+      },
+      {
+        "source_row": 11,
+        "temperature_C": 37,
+        "ph": 7.91,
+        "stock_a_mL": 224.619289,
+        "stock_b_mL": 275.71405,
+        "water_mL_nominal": 499.666661,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.54,
+        "source_mass_b_g_L": 3.34
+      },
+      {
+        "source_row": 12,
+        "temperature_C": 5,
+        "ph": 8.88,
+        "stock_a_mL": 194.796954,
+        "stock_b_mL": 305.431732,
+        "water_mL_nominal": 499.771314,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.07,
+        "source_mass_b_g_L": 3.7
+      },
+      {
+        "source_row": 12,
+        "temperature_C": 25,
+        "ph": 8.3,
+        "stock_a_mL": 194.796954,
+        "stock_b_mL": 305.431732,
+        "water_mL_nominal": 499.771314,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.07,
+        "source_mass_b_g_L": 3.7
+      },
+      {
+        "source_row": 12,
+        "temperature_C": 37,
+        "ph": 8.01,
+        "stock_a_mL": 194.796954,
+        "stock_b_mL": 305.431732,
+        "water_mL_nominal": 499.771314,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 3.07,
+        "source_mass_b_g_L": 3.7
+      },
+      {
+        "source_row": 13,
+        "temperature_C": 5,
+        "ph": 8.98,
+        "stock_a_mL": 167.51269,
+        "stock_b_mL": 332.67294,
+        "water_mL_nominal": 499.81437,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.64,
+        "source_mass_b_g_L": 4.03
+      },
+      {
+        "source_row": 13,
+        "temperature_C": 25,
+        "ph": 8.4,
+        "stock_a_mL": 167.51269,
+        "stock_b_mL": 332.67294,
+        "water_mL_nominal": 499.81437,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.64,
+        "source_mass_b_g_L": 4.03
+      },
+      {
+        "source_row": 13,
+        "temperature_C": 37,
+        "ph": 8.1,
+        "stock_a_mL": 167.51269,
+        "stock_b_mL": 332.67294,
+        "water_mL_nominal": 499.81437,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.64,
+        "source_mass_b_g_L": 4.03
+      },
+      {
+        "source_row": 14,
+        "temperature_C": 5,
+        "ph": 9.09,
+        "stock_a_mL": 140.228426,
+        "stock_b_mL": 359.914149,
+        "water_mL_nominal": 499.857425,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.21,
+        "source_mass_b_g_L": 4.36
+      },
+      {
+        "source_row": 14,
+        "temperature_C": 25,
+        "ph": 8.5,
+        "stock_a_mL": 140.228426,
+        "stock_b_mL": 359.914149,
+        "water_mL_nominal": 499.857425,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.21,
+        "source_mass_b_g_L": 4.36
+      },
+      {
+        "source_row": 14,
+        "temperature_C": 37,
+        "ph": 8.22,
+        "stock_a_mL": 140.228426,
+        "stock_b_mL": 359.914149,
+        "water_mL_nominal": 499.857425,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 2.21,
+        "source_mass_b_g_L": 4.36
+      },
+      {
+        "source_row": 15,
+        "temperature_C": 5,
+        "ph": 9.18,
+        "stock_a_mL": 116.116751,
+        "stock_b_mL": 383.853393,
+        "water_mL_nominal": 500.029856,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.83,
+        "source_mass_b_g_L": 4.65
+      },
+      {
+        "source_row": 15,
+        "temperature_C": 25,
+        "ph": 8.6,
+        "stock_a_mL": 116.116751,
+        "stock_b_mL": 383.853393,
+        "water_mL_nominal": 500.029856,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.83,
+        "source_mass_b_g_L": 4.65
+      },
+      {
+        "source_row": 15,
+        "temperature_C": 37,
+        "ph": 8.31,
+        "stock_a_mL": 116.116751,
+        "stock_b_mL": 383.853393,
+        "water_mL_nominal": 500.029856,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.83,
+        "source_mass_b_g_L": 4.65
+      },
+      {
+        "source_row": 16,
+        "temperature_C": 5,
+        "ph": 9.28,
+        "stock_a_mL": 95.177665,
+        "stock_b_mL": 404.490672,
+        "water_mL_nominal": 500.331663,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.5,
+        "source_mass_b_g_L": 4.9
+      },
+      {
+        "source_row": 16,
+        "temperature_C": 25,
+        "ph": 8.7,
+        "stock_a_mL": 95.177665,
+        "stock_b_mL": 404.490672,
+        "water_mL_nominal": 500.331663,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.5,
+        "source_mass_b_g_L": 4.9
+      },
+      {
+        "source_row": 16,
+        "temperature_C": 37,
+        "ph": 8.42,
+        "stock_a_mL": 95.177665,
+        "stock_b_mL": 404.490672,
+        "water_mL_nominal": 500.331663,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.5,
+        "source_mass_b_g_L": 4.9
+      },
+      {
+        "source_row": 17,
+        "temperature_C": 5,
+        "ph": 9.36,
+        "stock_a_mL": 78.045685,
+        "stock_b_mL": 423.476969,
+        "water_mL_nominal": 498.477346,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.23,
+        "source_mass_b_g_L": 5.13
+      },
+      {
+        "source_row": 17,
+        "temperature_C": 25,
+        "ph": 8.8,
+        "stock_a_mL": 78.045685,
+        "stock_b_mL": 423.476969,
+        "water_mL_nominal": 498.477346,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.23,
+        "source_mass_b_g_L": 5.13
+      },
+      {
+        "source_row": 17,
+        "temperature_C": 37,
+        "ph": 8.51,
+        "stock_a_mL": 78.045685,
+        "stock_b_mL": 423.476969,
+        "water_mL_nominal": 498.477346,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 1.23,
+        "source_mass_b_g_L": 5.13
+      },
+      {
+        "source_row": 18,
+        "temperature_C": 5,
+        "ph": 9.47,
+        "stock_a_mL": 60.913706,
+        "stock_b_mL": 439.161301,
+        "water_mL_nominal": 499.924993,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.96,
+        "source_mass_b_g_L": 5.32
+      },
+      {
+        "source_row": 18,
+        "temperature_C": 25,
+        "ph": 8.9,
+        "stock_a_mL": 60.913706,
+        "stock_b_mL": 439.161301,
+        "water_mL_nominal": 499.924993,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.96,
+        "source_mass_b_g_L": 5.32
+      },
+      {
+        "source_row": 18,
+        "temperature_C": 37,
+        "ph": 8.62,
+        "stock_a_mL": 60.913706,
+        "stock_b_mL": 439.161301,
+        "water_mL_nominal": 499.924993,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.96,
+        "source_mass_b_g_L": 5.32
+      },
+      {
+        "source_row": 19,
+        "temperature_C": 5,
+        "ph": 9.56,
+        "stock_a_mL": 48.22335,
+        "stock_b_mL": 451.543668,
+        "water_mL_nominal": 500.232982,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.76,
+        "source_mass_b_g_L": 5.47
+      },
+      {
+        "source_row": 19,
+        "temperature_C": 25,
+        "ph": 9,
+        "stock_a_mL": 48.22335,
+        "stock_b_mL": 451.543668,
+        "water_mL_nominal": 500.232982,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.76,
+        "source_mass_b_g_L": 5.47
+      },
+      {
+        "source_row": 19,
+        "temperature_C": 37,
+        "ph": 8.7,
+        "stock_a_mL": 48.22335,
+        "stock_b_mL": 451.543668,
+        "water_mL_nominal": 500.232982,
+        "final_mL": 1000,
+        "source_mass_a_g_L": 0.76,
+        "source_mass_b_g_L": 5.47
+      }
+    ]
+  }
+]
