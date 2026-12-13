@@ -1,6 +1,6 @@
 # ATLaS: Buffers
 
-Version **0.1.0** (preview), designed by Ugur Comlekcioglu. A free offline Desk & Bench tool for preparing documented buffer recipes and finding stock amounts for a target pH in published mixing tables. Download it from [the tool page](https://ugurlab.github.io/atlas-buffers/).
+Version **0.1.0** (preview), designed by Ugur Comlekcioglu. A free offline Desk & Bench tool for preparing documented buffer recipes and finding stock amounts for a target pH in published mixing tables. Download it from [the tool page](https://ugurlab.github.io/atlas-buffers/) or [Release v0.1.0](https://github.com/ugurlab/atlas-buffers/releases/tag/v0.1.0).
 
 ATLaS: Buffers is a separate tool from [ATLaS Solution Calculator](https://github.com/ugurlab/atlas-solution-calculator).
 
