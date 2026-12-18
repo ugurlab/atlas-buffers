@@ -17,8 +17,8 @@
     reference:['Buffer reference','Thermodynamic pKa at 25 °C and I = 0.']
   };
   const formula = {
-    recipes:'Scale the published concentration by the chosen strength ratio. Multiply molarity by final volume and the exact reagent-form molar mass. Stock volume follows C₁V₁ = C₂V₂. A percentage without a documented basis stays in the source units.',
-    tables:'Interpolate linearly in basic-stock fraction between adjacent published pH values. Keep stock and final concentrations fixed. Scale to the final volume. For Tris, interpolate the basic fraction and total amount, then express each component as mass.'
+    recipes:'Scale the published concentration by the chosen strength ratio. Multiply molarity by final volume and the exact reagent-form molar mass. Stock volume follows C₁V₁ = C₂V₂. Glacial acetic acid is given by volume: mass ÷ (assay/100) ÷ density, with 100 % and 1.049 g/mL assumed. A percentage without a documented basis stays in the source units.',
+    tables:'Interpolate linearly in basic-stock fraction between adjacent published pH values. Keep stock and final concentrations fixed. Scale to the final volume. For Tris, interpolate the basic fraction and total amount, then express each component as mass. Direct weighing uses the same moles as the stock volumes (stock molarity × stock volume), so the final composition matches the table. A stock is made in the volume you choose, or the smallest standard size at least 10 % above the need. Glacial acetic acid is measured by volume: mass ÷ (assay/100) ÷ density.'
   };
   const hydrate = {
     'sodium-phosphate':[
@@ -112,13 +112,27 @@
     $('tableFields').innerHTML = '<div class="form-grid"><p id="concentration" class="muted">Concentration: ' +
       (item.id === 'tris-hcl' ? '\u2248 ' : '') + item.nominal_total_buffer_mM +
       ' mM (the only one this table covers).</p>' +
-      temperature + field('Target pH','targetPH',input('targetPH'),true) + '<p id="rangeNote" class="muted full"></p></div>' +
+      temperature + field('Target pH','targetPH',input('targetPH'),true) + '<p id="rangeNote" class="muted full"></p>' +
+      (item.id === 'tris-hcl' ? '' :
+        field('Preparation','method',select('method',[option('stocks','From stocks'),
+          option('direct','Weigh directly')])) +
+        '<div id="stockSizeWrap">' + field('Stock volume to prepare','stockSize',select('stockSize',[option('auto','Auto'),
+          ...calc.STOCK_SIZES.map(size => option(size,size + ' mL'))])) + '</div>') + '</div>' +
+      (item.stocks.some(stock => stock.name === 'Acetic acid') ?
+        '<details class="forms" open><summary>Glacial acetic acid (from your bottle label)</summary><div class="component-grid">' +
+        field('Assay (%)','assay',input('assay','100')) + field('Density (g/mL)','density',input('density','1.049')) +
+        '</div></details>' : '') +
       (item.kind === 'calculated' ? '<p class="form-foot">Calculated table · published Henderson–Hasselbalch values.</p>' : '') +
       (hydrate[item.id] ? '<details class="forms"><summary>Stock reagent forms</summary><div class="component-grid">' +
         hydrate[item.id].map((forms,i) => forms ? field(item.stocks[i].name,'hydrate' + i,
           select('hydrate' + i,forms.map(([name,mass],n) => option(n,name + ' (' + mass + ' g/mol)')))) : '').join('') + '</div></details>' : '');
     if ($('temperature')) $('temperature').value = '25';
     updateRange();
+    toggleMethod();
+  }
+
+  function toggleMethod() {
+    if ($('stockSizeWrap')) $('stockSizeWrap').hidden = $('method').value !== 'stocks';
   }
 
   function temp() {
@@ -185,16 +199,30 @@
     const temperature = temp();
     const target = calc.number($('targetPH').value,'Target pH',true);
     const output = calc.tableResult(item,temperature,target,ml,item.nominal_total_buffer_mM);
+    const method = output.unit === 'g' ? 'tris' : $('method').value;
+    const forms = item.stocks.map((stock,i) => hydrate[item.id]?.[i]?.[Number($('hydrate' + i)?.value)]);
+    const prep = output.unit === 'g' ? null : calc.tablePrep(item,output,{method,stockML:$('stockSize').value,
+      molarMasses:forms.map(choice => choice?.[1]),assay:$('assay')?.value,density:$('density')?.value});
+    const reagent = (plan,i,precise) => plan.liquid ?
+      amount(plan.reagentML,'mL',precise) + ' ' + plan.liquid.label + ' (' + plan.liquid.assay + ' %, ' + plan.liquid.density + ' g/mL)' :
+      amount(plan.grams,'g',precise) + ' ' + (forms[i]?.[0] || item.stocks[i].chemical_form);
     const rows = item.stocks.map((stock,i) => {
-      const choice = hydrate[item.id]?.[i]?.[Number($('hydrate' + i)?.value)];
-      const name = choice?.[0] || stock.name;
-      const note = (precise = false) => output.unit === 'g' ?
-        'Weigh the published dry reagent. ' + stock.chemical_form + '.' :
-        'Prepare ' + stock.concentration_M + ' M stock with ' +
-        amount(stock.concentration_M * (choice?.[1] || stock.molar_mass_g_mol),'g',precise) +
-        ' per 1 L final stock volume. ' + (choice?.[0] || stock.chemical_form) + '.';
-      return {name, amount:output.amounts[i], unit:output.unit,
-        displayed:amount(output.amounts[i],output.unit),note:note(),exportNote:note(true)};
+      const plan = prep?.[i];
+      if (method === 'tris') {
+        const note = 'Weigh the published dry reagent. ' + stock.chemical_form + '.';
+        return {name:stock.name, amount:output.amounts[i], unit:'g', displayed:amount(output.amounts[i],'g'), note, exportNote:note};
+      }
+      if (method === 'direct') {
+        const note = precise => 'Same amount as ' + amount(plan.needML,'mL',precise) + ' of the ' + stock.concentration_M +
+          ' M stock in the table.' + (plan.liquid ? ' Measure the liquid with a pipette.' : ' ' + (forms[i]?.[0] || stock.chemical_form) + '.');
+        return {name:stock.name, amount:plan.liquid ? plan.reagentML : plan.grams, unit:plan.liquid ? 'mL' : 'g',
+          displayed:plan.liquid ? amount(plan.reagentML,'mL') + ' (' + plan.liquid.label + ')' : amount(plan.grams,'g'),
+          note:note(false), exportNote:note(true)};
+      }
+      const note = precise => 'Make ' + amount(plan.stockML,'mL',precise) + ' of ' + stock.concentration_M + ' M stock: ' +
+        reagent(plan,i,precise) + ', water to ' + amount(plan.stockML,'mL',precise) + '.';
+      return {name:stock.name + ' stock (' + stock.concentration_M + ' M)', amount:output.amounts[i], unit:'mL',
+        displayed:amount(output.amounts[i],'mL'), note:note(false), exportNote:note(true)};
     });
     const row = output.exact ? 'Exact source row ' + output.rows[0] :
       'Interpolated between rows ' + output.rows.join(' and ');
@@ -204,7 +232,10 @@
         'The source gives g/L for a nominal 0.05 M solution. Masses are scaled to your volume.' :
         item.kind_notes + ' ' + item.notes],
       ['Source',item.source.reference + ' ' + item.source.page_or_table,link(item.source.link,'Open source table')]];
-    if (output.unit === 'mL') {
+    if (method === 'direct') {
+      parts.splice(2,0,['Water','Dissolve the reagents in about 80 % of ' + amount(ml,'mL') +
+        ' of water, then make up to the final volume mark.']);
+    } else if (output.unit === 'mL') {
       const waterVolume = Math.max(0, ml - output.amounts[0] - output.amounts[1]);
       const waterNote = precise => amount(waterVolume,'mL',precise) + ' by volume difference. Use the final volume mark.';
       parts.splice(2,0,['Nominal added water',waterNote(false),null,waterNote(true)]);
@@ -279,6 +310,7 @@
     if (event.target.id === 'recipe') renderRecipeFields();
     if (event.target.id === 'table') renderTableFields();
     if (event.target.id === 'temperature') updateRange();
+    if (event.target.id === 'method') toggleMethod();
     if (/^form\d+$/.test(event.target.id)) toggleStock(event.target.id.slice(4));
     ready();
   });

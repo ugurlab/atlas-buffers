@@ -1,10 +1,10 @@
 const AtlasBuffers = (() => {
-  function number(input, label, allowZero = false) {
+  function number(input, label, allowZero = false, decimalOnly = false) {
     const value = String(input ?? '').trim();
     if (!value) throw Error(label === 'Target pH' ? 'Enter a target pH.' :
       'Enter ' + label[0].toLowerCase() + label.slice(1) + '.');
     if (!/^[+-]?(?:\d+(?:[.,]\d*)?|[.,]\d+)(?:e[+-]?\d+)?$/i.test(value) ||
-        /^[+-]?[1-9]\d*[.,]\d{3}$/.test(value)) {
+        (!decimalOnly && /^[+-]?[1-9]\d*[.,]\d{3}$/.test(value))) {
       throw Error('Enter ' + label + ' without thousands separators or ambiguous punctuation.');
     }
     const result = Number(value.replace(',', '.'));
@@ -19,6 +19,25 @@ const AtlasBuffers = (() => {
     const value = number(input, 'Final volume') * (unit === 'L' ? 1000 : 1);
     if (!Number.isFinite(value)) throw Error('Final volume is too large.');
     return value;
+  }
+
+  // Liquid reagents are measured by volume. Default glacial acetic acid: 100 % assay,
+  // density 1.049 g/mL at 25 °C; the pH tab lets the user enter the bottle's values.
+  const LIQUIDS = {'Acetic acid':{label:'glacial acetic acid',density:1.049,assay:100}};
+  const STOCK_SIZES = [10,25,50,100,250,500,1000];
+
+  function liquidML(grams, liquid) {
+    return grams / (liquid.assay / 100) / liquid.density;
+  }
+
+  function liquidSettings(name, assay, density) {
+    const base = LIQUIDS[name];
+    if (!base) return null;
+    const a = assay === undefined || assay === '' ? base.assay : number(assay, 'Assay (%)', false, true);
+    const d = density === undefined || density === '' ? base.density : number(density, 'Density (g/mL)', false, true);
+    if (a > 100) throw Error('Assay (%) must be 100 or less.');
+    if (d < 0.5 || d > 3) throw Error('Enter a density from 0.5 to 3 g/mL.');
+    return {label:base.label, assay:a, density:d};
   }
 
   const strengths = recipe => {
@@ -65,6 +84,13 @@ const AtlasBuffers = (() => {
     }
     if (presetTris) return {amount:null,unit:'',
       note:nominal + ' ' + component.unit + ' Tris. Use a Tris stock pre-adjusted to the source pH.'};
+    if (molarity !== null && LIQUIDS[component.name] && /glacial/i.test(component.form_used)) {
+      const liquid = LIQUIDS[component.name];
+      const grams = molarity * liters * form.molar_mass_g_per_mol;
+      return {amount:liquidML(grams, liquid), unit:'mL', grams,
+        note:liquid.label + ' · ' + liquid.density + ' g/mL, ' + liquid.assay + ' % assumed (= ' +
+          Number(grams.toPrecision(4)) + ' g). Correct for your bottle label. ' + note};
+    }
     if (molarity !== null && form?.formula) {
       const selected = choice.form ? forms.find(item => item.form === choice.form) : form;
       if (!selected) throw Error('Unsupported reagent form for ' + component.name + '.');
@@ -145,6 +171,37 @@ const AtlasBuffers = (() => {
     return {amounts:values, rows:[a.source_row,b.source_row],exact:!!exact, unit:tris ? 'g' : 'mL'};
   }
 
+  // Amounts needed to prepare a table buffer, either from the table's stock solutions
+  // (stock volume chosen by the user, or the smallest standard size that covers the need)
+  // or by weighing each component directly into the final volume. Both give the same
+  // final composition as the published table.
+  function tablePrep(table, output, options = {}) {
+    if (output.unit !== 'mL') throw Error('This table already gives masses.');
+    const method = options.method || 'stocks';
+    if (!['stocks','direct'].includes(method)) throw Error('Choose a preparation method.');
+    return table.stocks.map((stock, i) => {
+      const needML = output.amounts[i];
+      const moles = stock.concentration_M * needML / 1000;
+      const molarMass = options.molarMasses?.[i] || stock.molar_mass_g_mol;
+      const liquid = liquidSettings(stock.name, options.assay, options.density);
+      let stockML = null;
+      if (method === 'stocks') {
+        if (options.stockML === undefined || options.stockML === 'auto') {
+          stockML = STOCK_SIZES.find(size => size >= needML * 1.1) ??
+            Math.ceil(needML * 1.1 / 100) * 100;
+        } else {
+          stockML = number(options.stockML, 'Stock volume');
+          if (stockML < needML) throw Error('The stock volume (' + stockML + ' mL) is smaller than the ' +
+            Number(needML.toPrecision(4)) + ' mL of ' + stock.name.toLowerCase() + ' stock needed.');
+        }
+      }
+      const reagentMoles = method === 'stocks' ? stock.concentration_M * stockML / 1000 : moles;
+      const grams = reagentMoles * molarMass;
+      return {needML, stockML, moles, grams, molarMass,
+        liquid, reagentML: liquid ? liquidML(grams, liquid) : null};
+    });
+  }
+
   function references(cards, query, ph) {
     const normalize = value => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
     const term = normalize(query.trim());
@@ -152,5 +209,5 @@ const AtlasBuffers = (() => {
       (ph === null || (card.range && card.range[0] <= ph && ph <= card.range[1])));
   }
 
-  return {number,volume,strengths,optionsFor,recipeResult,series,predictPH,tableResult,references};
+  return {number,volume,strengths,optionsFor,recipeResult,series,predictPH,tableResult,tablePrep,references,STOCK_SIZES};
 })();

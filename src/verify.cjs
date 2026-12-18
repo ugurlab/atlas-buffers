@@ -93,6 +93,45 @@ const tris = core.tableResult(table('tris-hcl'),25,8,250,50);
 near(tris.amounts[0],1.11);
 near(tris.amounts[1],0.6625);
 
+// Liquid acetic acid by volume. 1x TAE, 1 L: 20 mM x 60.05 g/mol = 1.201 g; /1.049 g/mL = 1.14490 mL.
+const taeAcid = core.recipeResult(recipe('tae'),1000,1).find(r=>r.name==='Acetic acid');
+assert.equal(taeAcid.unit,'mL');
+near(taeAcid.amount,1.201/1.049,1e-9);
+// Acetate pH 4.6, 100 mL: table 49 mL sodium acetate + 51 mL acetic acid (0.2 M each).
+const acetate = table('acetate');
+const ac = core.tableResult(acetate,18,4.6,100,200);
+// Stocks, automatic size: 49 x 1.1 = 53.9 -> 100 mL; 0.02 mol x 136.09 = 2.7218 g; 0.02 x 60.05 = 1.201 g -> 1.14490 mL.
+let prep = core.tablePrep(acetate,ac,{method:'stocks'});
+assert.equal(prep[0].stockML,100); assert.equal(prep[1].stockML,100);
+near(prep[0].grams,2.7218,1e-9); near(prep[1].reagentML,1.201/1.049,1e-9);
+// Stocks, 500 mL chosen: 0.1 mol acetic acid = 6.005 g = 5.72450 mL; 25 mL is refused (49 mL needed).
+prep = core.tablePrep(acetate,ac,{method:'stocks',stockML:'500'});
+near(prep[1].reagentML,6.005/1.049,1e-9);
+assert.throws(()=>core.tablePrep(acetate,ac,{method:'stocks',stockML:'25'}),/smaller than/);
+// Direct: 0.2 M x 49 mL = 9.8 mmol -> 1.333682 g trihydrate; 0.2 M x 51 mL = 10.2 mmol -> 0.61251 g = 0.583899 mL.
+prep = core.tablePrep(acetate,ac,{method:'direct'});
+near(prep[0].grams,1.333682,1e-9); near(prep[1].reagentML,0.61251/1.049,1e-9);
+// Bottle label 99.7 % and 1.05 g/mL: 0.61251 / 0.997 / 1.05 = 0.585095 mL.
+near(core.tablePrep(acetate,ac,{method:'direct',assay:'99.7',density:'1.05'})[1].reagentML,0.61251/0.997/1.05,1e-9);
+assert.throws(()=>core.tablePrep(acetate,ac,{method:'direct',assay:'120'}));
+// The default density as typed in the form (three decimals) is accepted.
+near(core.tablePrep(acetate,ac,{method:'direct',assay:'100',density:'1.049'})[1].reagentML,0.61251/1.049,1e-9);
+near(core.tablePrep(acetate,ac,{method:'direct',assay:'100',density:'1,049'})[1].reagentML,0.61251/1.049,1e-9);
+// Direct weighing keeps the table composition for every table row of the other systems.
+for (const id of ['sodium-phosphate','potassium-phosphate','acetate','citrate']) {
+  const t = table(id);
+  for (const r of t.rows) {
+    const out = core.tableResult(t,r.temperature_C,r.ph,250,t.nominal_total_buffer_mM);
+    const direct = core.tablePrep(t,out,{method:'direct'});
+    direct.forEach((d,i)=>near(d.moles,t.stocks[i].concentration_M*r[i?'stock_b_mL':'stock_a_mL']*250/r.final_mL/1000,1e-12));
+    core.tablePrep(t,out,{method:'stocks'}).forEach((d,i)=>assert(d.stockML >= out.amounts[i]));
+  }
+}
+// Phosphate pH 7.0, 250 mL from 0.2 M stocks: 76.25 mL dibasic -> automatic 100 mL stock = 3.561 g dihydrate.
+near(core.tablePrep(sodium,phosphate,{method:'stocks'})[0].grams,3.561,1e-9);
+assert.throws(()=>core.tablePrep(table('tris-hcl'),tris,{}));
+assert(!scripts[2].includes('per 1 L final stock volume'));
+
 const directory = process.env.ATLAS_DATA_DIR || path.join(__dirname,'..','data');
 const python = process.env.ATLAS_PYTHON || 'python';
 const pythonScript = [

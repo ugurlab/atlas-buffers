@@ -1,6 +1,6 @@
 # ATLaS: Buffers
 
-Version **0.1.0** (preview), designed by Ugur Comlekcioglu. A free offline Desk & Bench tool for preparing documented buffer recipes and finding stock amounts for a target pH in published mixing tables. Download it from [the tool page](https://ugurlab.github.io/atlas-buffers/) or [Release v0.1.0](https://github.com/ugurlab/atlas-buffers/releases/tag/v0.1.0).
+Version **0.1.1** (preview), designed by Ugur Comlekcioglu. A free offline Desk & Bench tool for preparing documented buffer recipes and finding stock amounts for a target pH in published mixing tables. Download it from [the tool page](https://ugurlab.github.io/atlas-buffers/) or from [Releases](https://github.com/ugurlab/atlas-buffers/releases).
 
 ATLaS: Buffers is a separate tool from [ATLaS Solution Calculator](https://github.com/ugurlab/atlas-solution-calculator).
 
@@ -11,7 +11,7 @@ Open `app/atlas-buffers.html` in a current browser. The single HTML file include
 ## What it does
 
 - **Recipes** — 32 documented recipes, scaled to a final volume and a documented strength, with a choice of reagent form (anhydrous, hydrate or stock solution), preparation steps, how the pH is set, storage notes and sources.
-- **pH tables** — sodium phosphate, potassium phosphate, acetate, citrate and Tris. Stock amounts for a target pH come from published mixing tables. Between two rows the app interpolates linearly in the basic-stock fraction; it never extrapolates beyond a table, to another concentration or between temperatures. No pH value comes from a thermodynamic model.
+- **pH tables** — sodium phosphate, potassium phosphate, acetate, citrate and Tris. Stock amounts for a target pH come from published mixing tables. Between two rows the app interpolates linearly in the basic-stock fraction; it never extrapolates beyond a table, to another concentration or between temperatures. Prepare from the table's stock solutions in a stock volume you choose, or weigh the components directly into the final volume; both give the table's composition. Glacial acetic acid is given in mL, using the assay and density from your bottle label. No pH value comes from a thermodynamic model.
 - **Buffer reference** — 41 read-only cards with NIST thermodynamic pKa values (25 °C, I = 0), useful pH ranges and notes.
 
 This is a research preview. The author assumes no responsibility for laboratory use. Check the final pH with a calibrated pH meter.
@@ -32,6 +32,11 @@ node verify.cjs
 - `data/ph-tables.json`, `data/ph-tables/` — the five published mixing tables, checked twice against their sources; `data/interpolation.md` and `data/interpolation_test.py` — interpolation rules and the leave-one-out test.
 - `data/ph-systems.json` — NIST constants for the four table systems (reference only).
 - `research/` — buffer constants and their evidence used by the reference cards; `research/sources.md` lists the sources.
+
+## Changes
+
+- **0.1.1** — Glacial acetic acid is given in mL (assay and density editable) instead of grams, in pH tables and recipes such as 1× TAE. pH tables: choose the stock volume to prepare (or Auto) instead of a fixed 1 L, or weigh the components directly into the final volume.
+- **0.1.0** — First preview.
 
 ## Citation
 

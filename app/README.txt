@@ -1,5 +1,5 @@
 ATLaS: Buffers
-Version 0.1.0 (preview)
+Version 0.1.1 (preview)
 Copyright (c) 2026 Ugur Comlekcioglu. MIT License.
 
 Open atlas-buffers.html in Chrome, Edge or Firefox.
@@ -18,6 +18,10 @@ pH tables
   acetate (0.2 M, 18 C), citrate (0.1 M, temperature not given by the source) and Tris (about 50 mM, 5/25/37 C).
 - Values come from published mixing tables. Between two table rows the app interpolates;
   it never goes beyond the table, to another concentration or to another temperature.
+- Prepare from the table's stock solutions (you choose the stock volume, or Auto picks the smallest
+  standard size at least 10 % above the need) or weigh each component directly into the final volume;
+  both give the table's final composition.
+- Glacial acetic acid is given in mL; enter the assay and density from your bottle label.
 - No pH value is calculated from a thermodynamic model.
 
 Buffer reference

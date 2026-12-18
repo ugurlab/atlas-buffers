@@ -1,4 +1,4 @@
-# Validation — ATLaS: Buffers 0.1.0 (preview)
+# Validation — ATLaS: Buffers 0.1.1 (preview)
 
 Checks actually run on 2026-12-13. They test that the app reproduces its sources; no laboratory measurements were made.
 
@@ -6,7 +6,8 @@ Checks actually run on 2026-12-13. They test that the app reproduces its sources
 
 - All 109 published pH rows of the five tables are reproduced exactly when their pH is requested.
 - 95 interior rows held out one at a time: the app's interpolation matches `data/interpolation_test.py`. Largest difference from the published table: sodium phosphate 0.040, potassium phosphate 0.042, acetate 0.034, citrate 0.025, Tris 0.040 pH.
-- 422 numeric assertions; all 32 recipes render with complete data; out-of-range pH, other concentrations and unpublished temperatures are refused; empty input message; UTF-8 with no replacement characters; no scripts or fonts loaded from other sites.
+- 536 numeric assertions; all 32 recipes render with complete data; out-of-range pH, other concentrations and unpublished temperatures are refused; empty input message; UTF-8 with no replacement characters; no scripts or fonts loaded from other sites.
+- 0.1.1 additions, hand-computed: 1× TAE, 1 L → 1.201 g acetic acid = 1.1449 mL glacial (1.049 g/mL); acetate pH 4.6, 100 mL → stocks 49 + 51 mL, Auto stock size 100 mL (2.7218 g sodium acetate trihydrate; 1.1449 mL glacial acetic acid), 500 mL stock → 5.7245 mL acid, a 25 mL stock is refused; direct weighing 1.3337 g trihydrate + 0.5839 mL acid; bottle values 99.7 % and 1.05 g/mL → 0.5851 mL. For every row of the phosphate, acetate and citrate tables, direct weighing gives the same moles as the stock volumes, and every Auto stock covers its need.
 - The build is reproducible: rebuilding from `src/` gives a byte-identical HTML file.
 
 ## Independent review (Claude)
